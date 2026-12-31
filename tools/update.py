@@ -24,11 +24,17 @@ def upcoming(rows,now):
     return sorted(r,key=lambda x:int(x["dateStartTournament"]))
 def plane_of(detail):
     """first normal plane; reskins and copies of other nations have a special sign before the name"""
-    c=[(p["image"],land,p["name"].strip()) for land,L in detail["allTechnics"].items() for p in L]
+    T=detail.get("allTechnics") or {}
+    c=[(p["image"],land,p["name"].strip()) for land,L in T.items() for p in L] if isinstance(T,dict) else []
+    if not c: return None                                  # tournament is listed, plane not published yet
     good=[x for x in c if re.match(r"[A-Za-z0-9]",x[2])] or c
     p,land,name=good[0]; land=land.replace("country_","")
     if not (re.fullmatch(r"[a-z0-9_\-]+",p) and re.fullmatch(r"[a-z]+",land)): raise ValueError(f"strange plane: {good[0]}")
     return p,land,re.sub(r'[^A-Za-z0-9 .\-/]',"",name).strip()
+def add_plane(planes,p,land,name):
+    if p in planes: return
+    if title(name) in [title(n) for _,n in planes.values()]: name=re.sub(r"[^A-Za-z0-9]","",p)[:16]   # two planes must not share one file
+    planes[p]=[land,name]
 def mission(p,land,name,t):
     s=open(os.path.join(T,"base.blk"),encoding="utf-8").read()
     for a,b in(("@PLANE@",p),("@COUNTRY@",land),("@NAME@",name),("@TITLE@",t)): s=s.replace(a,b)
@@ -43,10 +49,12 @@ def main():
     elif not a.offline:
         nxt=[]
         for x in upcoming(ask({"action":"GetActiveTournaments","countCard":15},post=True)["data"],now)[:4]:
-            p,land,name=plane_of(ask({"action":"DetailTournament","id":x["tournamentID"]})); planes.setdefault(p,[land,name])
-            nxt.append({"id":int(x["tournamentID"]),"start":int(x["dateStartTournament"]),"plane":p})
-        if nxt: state={"plane":nxt[0]["plane"],"next":nxt}
-        else: print("no coming SB Air 1x1 found, plane stays",state["plane"])
+            f=plane_of(ask({"action":"DetailTournament","id":x["tournamentID"]}))
+            if f: add_plane(planes,*f)
+            nxt.append({"id":int(x["tournamentID"]),"start":int(x["dateStartTournament"]),"plane":f[0] if f else ""})
+        if nxt and nxt[0]["plane"]: state["plane"]=nxt[0]["plane"]
+        else: print("::warning::next SB Air 1x1 or its plane is not published yet, plane stays",state["plane"])
+        state["next"]=nxt
     os.makedirs(OUT,exist_ok=True)
     for p,(land,name) in planes.items(): save(os.path.join(OUT,title(name)+".blk"),mission(p,land,name,title(name)))
     p=state["plane"]; save(os.path.join(OUT,LIVE+".blk"),mission(p,*planes[p],LIVE))
@@ -56,7 +64,7 @@ def main():
     day=lambda t:datetime.datetime.fromtimestamp(t,datetime.timezone.utc).strftime("%a %d %b %Y, %H:%M UTC")
     R=open(os.path.join(T,"README.template.md"),encoding="utf-8").read()
     R=R.replace("@NOW@",planes[p][1]).replace("@LIVE@",raw+LIVE+".blk")
-    R=R.replace("@NEXT@","\n".join(f"| {day(x['start'])} | **{planes[x['plane']][1]}** | [details]({SITE}index.php?action=tournament&id={x['id']}) |" for x in state["next"]) or "| not published yet | | |")
+    R=R.replace("@NEXT@","\n".join(f"| {day(x['start'])} | {'**'+planes[x['plane']][1]+'**' if x['plane'] else 'not published yet'} | [details]({SITE}index.php?action=tournament&id={x['id']}) |" for x in state["next"]) or "| not published yet | | |")
     R=R.replace("@PLANES@","\n".join(f"| {n} | `{title(n)}` | `{raw}{title(n)}.blk` |" for _,(l,n) in sorted(planes.items(),key=lambda q:q[1][1])))
     save(os.path.join(ROOT,"README.md"),R); print("live plane:",planes[p][1])
 if __name__=="__main__": main()
