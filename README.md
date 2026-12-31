@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v39).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v40).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane, and you can take it from any nation that has it.
 
@@ -30,6 +30,7 @@ raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels
 2. Paste the title and the URL from above. The title must match, otherwise the plane is not set. Paste the URL **without** `https://`, exactly as shown. With it the game says "Mission download failed".
 3. Click the mission once so that it loads. If the plane has changed, press the round refresh button.
 4. One pilot creates the room in Simulator Battles, the others join. Please spread over both teams.
+5. **Every pilot needs the map in his own list, with the same title as the host.** Then the game gives him the plane of any listed nation. Without the map he only gets planes from his own hangar, and for example the German La-5FN is not available.
 
 ## Train another plane
 Same steps, with the title and URL of the plane:

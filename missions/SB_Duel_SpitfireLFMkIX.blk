@@ -411,7 +411,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s00"
 target:t="zaa"
@@ -484,7 +483,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s00"
 target:t="zaa"
@@ -567,7 +565,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s01"
 target:t="zaa"
@@ -640,7 +637,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s01"
 target:t="zaa"
@@ -723,7 +719,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s02"
 target:t="zaa"
@@ -796,7 +791,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s02"
 target:t="zaa"
@@ -879,7 +873,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s03"
 target:t="zaa"
@@ -952,7 +945,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s03"
 target:t="zaa"
@@ -1035,7 +1027,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s04"
 target:t="zaa"
@@ -1108,7 +1099,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s04"
 target:t="zaa"
@@ -1191,7 +1181,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s05"
 target:t="zaa"
@@ -1264,7 +1253,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s05"
 target:t="zaa"
@@ -1347,7 +1335,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s06"
 target:t="zaa"
@@ -1420,7 +1407,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s06"
 target:t="zaa"
@@ -1503,7 +1489,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s07"
 target:t="zaa"
@@ -1576,7 +1561,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s07"
 target:t="zaa"
@@ -1659,7 +1643,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s08"
 target:t="zaa"
@@ -1732,7 +1715,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s08"
 target:t="zaa"
@@ -1815,7 +1797,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s09"
 target:t="zaa"
@@ -1888,7 +1869,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s09"
 target:t="zaa"
@@ -1971,7 +1951,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s10"
 target:t="zaa"
@@ -2044,7 +2023,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s10"
 target:t="zaa"
@@ -2127,7 +2105,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s11"
 target:t="zaa"
@@ -2200,7 +2177,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s11"
 target:t="zaa"
@@ -2283,7 +2259,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s12"
 target:t="zaa"
@@ -2356,7 +2331,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s12"
 target:t="zaa"
@@ -2439,7 +2413,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s13"
 target:t="zaa"
@@ -2512,7 +2485,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s13"
 target:t="zaa"
@@ -2595,7 +2567,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s14"
 target:t="zaa"
@@ -2668,7 +2639,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s14"
 target:t="zaa"
@@ -2751,7 +2721,6 @@ comparasion_func:t="less"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s15"
 target:t="zaa"
@@ -2824,7 +2793,6 @@ comparasion_func:t="more"
 unitWhenInArea{
 math:t="2D"
 object_type:t="isActive"
-object_marking:i=0
 check_objects:t="any"
 object:t="s15"
 target:t="zaa"
@@ -41402,17 +41370,7 @@ armada{
 name:t="t1_player01"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -31000]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41439,17 +41397,7 @@ armada{
 name:t="t1_player02"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30960]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41476,17 +41424,7 @@ armada{
 name:t="t1_player03"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30920]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41513,17 +41451,7 @@ armada{
 name:t="t1_player04"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30880]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41550,17 +41478,7 @@ armada{
 name:t="t1_player05"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30840]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41587,17 +41505,7 @@ armada{
 name:t="t1_player06"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30800]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41624,17 +41532,7 @@ armada{
 name:t="t1_player07"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30760]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41661,17 +41559,7 @@ armada{
 name:t="t1_player08"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30720]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41698,17 +41586,7 @@ armada{
 name:t="t2_player01"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30360]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41735,17 +41613,7 @@ armada{
 name:t="t2_player02"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30320]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41772,17 +41640,7 @@ armada{
 name:t="t2_player03"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30280]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41809,17 +41667,7 @@ armada{
 name:t="t2_player04"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30240]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41846,17 +41694,7 @@ armada{
 name:t="t2_player05"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30200]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41883,17 +41721,7 @@ armada{
 name:t="t2_player06"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30160]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41920,17 +41748,7 @@ armada{
 name:t="t2_player07"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30120]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -41957,17 +41775,7 @@ armada{
 name:t="t2_player08"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [31000, 5000, -30080]]
 unit_class:t="dummy_plane"
-objLayer:i=1
-closed_waypoints:b=no
 weapons:t=""
-bullets0:t=""
-bullets1:t=""
-bullets2:t=""
-bullets3:t=""
-bulletsCount0:i=0
-bulletsCount1:i=0
-bulletsCount2:i=0
-bulletsCount3:i=0
 props{
 army:i=0
 count:i=1
@@ -42186,637 +41994,531 @@ areas{
 zaa{
 type:t="Cylinder"
 tm:m=[[45500, 0, 0] [0, 8000, 0] [0, 0, 45500] [-4000, 0, 4000]]
-objLayer:i=4
 props{}
 }
 zab{
 type:t="Cylinder"
 tm:m=[[200000, 0, 0] [0, 8000, 0] [0, 0, 200000] [8000, 0, 2000]]
-objLayer:i=4
 props{}
 }
 zac{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [8000, 0, 2000]]
-objLayer:i=4
 props{}
 }
 zad{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, -1000]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, -1000]]
 props{}
 }
 zae{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, -600]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, -600]]
 props{}
 }
 zaf{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, -200]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, -200]]
 props{}
 }
 zag{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 200]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 200]]
 props{}
 }
 zah{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 600]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 600]]
 props{}
 }
 zai{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 1000]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 1000]]
 props{}
 }
 zaj{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 1400]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 1400]]
 props{}
 }
 zak{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 1800]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 1800]]
 props{}
 }
 zal{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 2200]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 2200]]
 props{}
 }
 zam{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 2600]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 2600]]
 props{}
 }
 zan{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 3000]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 3000]]
 props{}
 }
 zao{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 3400]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 3400]]
 props{}
 }
 zap{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 3800]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 3800]]
 props{}
 }
 zaq{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 4200]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 4200]]
 props{}
 }
 zar{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 4600]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 4600]]
 props{}
 }
 zas{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [4500, 1700, 5000]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [4500, 1700, 5000]]
 props{}
 }
 zat{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, -250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, -250]]
 props{}
 }
 zau{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 250]]
 props{}
 }
 zav{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 750]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 750]]
 props{}
 }
 zaw{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 1250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 1250]]
 props{}
 }
 zax{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 1750]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 1750]]
 props{}
 }
 zay{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 2250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 2250]]
 props{}
 }
 zaz{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 2750]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 2750]]
 props{}
 }
 za0{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 3250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 3250]]
 props{}
 }
 za1{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 3750]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 3750]]
 props{}
 }
 za2{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [3500, 2000, 4250]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [3500, 2000, 4250]]
 props{}
 }
 za3{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [26000, 0, 26000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-25500, 0, -8250]]
 props{}
 }
 za4{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [26000, 0, 26000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-25500, 0, -8250]]
 props{}
 }
 za5{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [26000, 0, 26000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-25500, 0, -8250]]
 props{}
 }
 za6{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [26000, 1500, 22500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-25500, 1500, -11750]]
 props{}
 }
 za7{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [26000, 1500, 29500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-25500, 1500, -4750]]
 props{}
 }
 za8{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-25500, 1500, -8250]]
 props{}
 }
 za9{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 29300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-25500, 1500, -4950]]
 props{}
 }
 zba{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 22700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-25500, 1500, -11550]]
 props{}
 }
 zbb{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-25500, 1500, -8250]]
 props{}
 }
 zbc{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-26000, 0, 7000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [12000, 0, -25250]]
 props{}
 }
 zbd{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-26000, 0, 7000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [12000, 0, -25250]]
 props{}
 }
 zbe{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-26000, 0, 7000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [12000, 0, -25250]]
 props{}
 }
 zbf{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-26000, 1500, 3500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [12000, 1500, -28750]]
 props{}
 }
 zbg{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-26000, 1500, 10500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [12000, 1500, -21750]]
 props{}
 }
 zbh{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, 7000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12000, 1500, -25250]]
 props{}
 }
 zbi{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, 10300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12000, 1500, -21950]]
 props{}
 }
 zbj{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, 3700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12000, 1500, -28550]]
 props{}
 }
 zbk{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, 7000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12000, 1500, -25250]]
 props{}
 }
 zbl{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [26000, 0, 5000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [23500, 0, -2750]]
 props{}
 }
 zbm{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [26000, 0, 5000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [23500, 0, -2750]]
 props{}
 }
 zbn{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [26000, 0, 5000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [23500, 0, -2750]]
 props{}
 }
 zbo{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [26000, 1500, 1500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [23500, 1500, -6250]]
 props{}
 }
 zbp{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [26000, 1500, 8500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [23500, 1500, 750]]
 props{}
 }
 zbq{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 5000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [23500, 1500, -2750]]
 props{}
 }
 zbr{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 8300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [23500, 1500, 550]]
 props{}
 }
 zbs{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 1700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [23500, 1500, -6050]]
 props{}
 }
 zbt{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, 5000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [23500, 1500, -2750]]
 props{}
 }
 zbu{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-5500, 0, -11000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-8250, 0, 21250]]
 props{}
 }
 zbv{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-5500, 0, -11000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-8250, 0, 21250]]
 props{}
 }
 zbw{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-5500, 0, -11000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-8250, 0, 21250]]
 props{}
 }
 zbx{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-5500, 1500, -14500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-8250, 1500, 17750]]
 props{}
 }
 zby{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-5500, 1500, -7500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-8250, 1500, 24750]]
 props{}
 }
 zbz{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-5500, 1500, -11000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-8250, 1500, 21250]]
 props{}
 }
 zb0{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-5500, 1500, -7700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-8250, 1500, 24550]]
 props{}
 }
 zb1{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-5500, 1500, -14300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-8250, 1500, 17950]]
 props{}
 }
 zb2{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-5500, 1500, -11000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-8250, 1500, 21250]]
 props{}
 }
 zb3{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [9500, 0, -13500]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-9000, 0, 7250]]
 props{}
 }
 zb4{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [9500, 0, -13500]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-9000, 0, 7250]]
 props{}
 }
 zb5{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [9500, 0, -13500]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-9000, 0, 7250]]
 props{}
 }
 zb6{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [9500, 1500, -17000]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-9000, 1500, 3750]]
 props{}
 }
 zb7{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [9500, 1500, -10000]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-9000, 1500, 10750]]
 props{}
 }
 zb8{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9500, 1500, -13500]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 7250]]
 props{}
 }
 zb9{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9500, 1500, -10200]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 10550]]
 props{}
 }
 zca{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9500, 1500, -16800]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 3950]]
 props{}
 }
 zcb{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9500, 1500, -13500]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 7250]]
 props{}
 }
 zcc{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [26000, 0, -9000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [11500, 0, 19000]]
 props{}
 }
 zcd{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [26000, 0, -9000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [11500, 0, 19000]]
 props{}
 }
 zce{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [26000, 0, -9000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [11500, 0, 19000]]
 props{}
 }
 zcf{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [26000, 1500, -12500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [11500, 1500, 15500]]
 props{}
 }
 zcg{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [26000, 1500, -5500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [11500, 1500, 22500]]
 props{}
 }
 zch{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, -9000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11500, 1500, 19000]]
 props{}
 }
 zci{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, -5700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11500, 1500, 22300]]
 props{}
 }
 zcj{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, -12300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11500, 1500, 15700]]
 props{}
 }
 zck{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [26000, 1500, -9000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11500, 1500, 19000]]
 props{}
 }
 zcl{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-26000, 0, -26000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-500, 0, -15250]]
 props{}
 }
 zcm{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-26000, 0, -26000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-500, 0, -15250]]
 props{}
 }
 zcn{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-26000, 0, -26000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-500, 0, -15250]]
 props{}
 }
 zco{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-26000, 1500, -29500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-500, 1500, -18750]]
 props{}
 }
 zcp{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-26000, 1500, -22500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-500, 1500, -11750]]
 props{}
 }
 zcq{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, -26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-500, 1500, -15250]]
 props{}
 }
 zcr{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, -22700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-500, 1500, -11950]]
 props{}
 }
 zcs{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, -29300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-500, 1500, -18550]]
 props{}
 }
 zct{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-26000, 1500, -26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-500, 1500, -15250]]
 props{}
 }
 zcu{
 type:t="Cylinder"
-tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [3500, 0, -26000]]
-objLayer:i=4
+tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-16500, 0, -26000]]
 props{}
 }
 zcv{
 type:t="Cylinder"
-tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [3500, 0, -26000]]
-objLayer:i=4
+tm:m=[[10400, 0, 0] [0, 8000, 0] [0, 0, 10400] [-16500, 0, -26000]]
 props{}
 }
 zcw{
 type:t="Cylinder"
-tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [3500, 0, -26000]]
-objLayer:i=4
+tm:m=[[5900, 0, 0] [0, 8000, 0] [0, 0, 5900] [-16500, 0, -26000]]
 props{}
 }
 zcx{
 type:t="Point"
-tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [3500, 1500, -29500]]
-objLayer:i=3
+tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-16500, 1500, -29500]]
 props{}
 }
 zcy{
 type:t="Point"
-tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [3500, 1500, -22500]]
-objLayer:i=3
+tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-16500, 1500, -22500]]
 props{}
 }
 zcz{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3500, 1500, -26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-16500, 1500, -26000]]
 props{}
 }
 zc0{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3500, 1500, -22700]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-16500, 1500, -22700]]
 props{}
 }
 zc1{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3500, 1500, -29300]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-16500, 1500, -29300]]
 props{}
 }
 zc2{
 type:t="Point"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [3500, 1500, -26000]]
-objLayer:i=3
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-16500, 1500, -26000]]
 props{}
 }
 zc3{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 2000]]
-objLayer:i=3
 props{}
 }
 zc4{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-32500, 1500, -32500]]
-objLayer:i=3
 props{}
 }
 zc5{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [32500, 1500, 32500]]
-objLayer:i=3
 props{}
 }
 zc6{
 type:t="Box"
 tm:m=[[70000, 0, 0] [0, 10000, 0] [0, 0, 70000] [0, 0, 0]]
-objLayer:i=0
 props{}
 }
 zc7{
 type:t="Point"
-tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [13000, 2000, 2000]]
-objLayer:i=3
+tm:m=[[200, 0, 0] [0, 200, 0] [0, 0, 200] [13000, 2000, 2000]]
 props{}
 }
 }
