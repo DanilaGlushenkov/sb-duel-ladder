@@ -43,7 +43,7 @@ raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels
 | Ki-44-II Hei | Япония, Китай | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
 | Ki-84 Ko | Япония, Китай | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
 | La-5FN | СССР, Германия | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
-| Spitfire LF Mk IX | Британия, США, СССР | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Spitfire LF Mk IX | Британия, США, СССР, Израиль | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
 | Yak-3 | СССР, Франция | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
 
 ## Правила

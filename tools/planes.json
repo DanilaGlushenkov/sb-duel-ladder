@@ -4,7 +4,8 @@
   "speed": 419,
   "nations": {
    "germany": [
-    "bf-109f-4"
+    "bf-109f-4",
+    "bf-109f-4_trop"
    ],
    "usa": [
     "bf-109f-4_usa"
@@ -88,13 +89,17 @@
   "speed": 416,
   "nations": {
    "britain": [
-    "spitfire_ix"
+    "spitfire_ix",
+    "spitfire_ix_plagis"
    ],
    "usa": [
     "spitfire_ix_usa"
    ],
    "ussr": [
     "spitfire_ix_ussr"
+   ],
+   "israel": [
+    "spitfire_mk9c_iaf"
    ]
   }
  },

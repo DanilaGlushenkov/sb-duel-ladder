@@ -122,8 +122,10 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 spitfire_ix:b=yes
+spitfire_ix_plagis:b=yes
 spitfire_ix_usa:b=yes
 spitfire_ix_ussr:b=yes
+spitfire_mk9c_iaf:b=yes
 }
 }
 teamB{
@@ -133,8 +135,10 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 spitfire_ix:b=yes
+spitfire_ix_plagis:b=yes
 spitfire_ix_usa:b=yes
 spitfire_ix_ussr:b=yes
+spitfire_mk9c_iaf:b=yes
 }
 }
 }
@@ -143,6 +147,11 @@ editSlotbar{
 keepOwnUnits:b=no
 country_britain{
 spitfire_ix{
+crewSkillsPercent:i=100
+allWeapons:b=yes
+allModifications:b=yes
+}
+spitfire_ix_plagis{
 crewSkillsPercent:i=100
 allWeapons:b=yes
 allModifications:b=yes
@@ -157,6 +166,13 @@ allModifications:b=yes
 }
 country_ussr{
 spitfire_ix_ussr{
+crewSkillsPercent:i=100
+allWeapons:b=yes
+allModifications:b=yes
+}
+}
+country_israel{
+spitfire_mk9c_iaf{
 crewSkillsPercent:i=100
 allWeapons:b=yes
 allModifications:b=yes

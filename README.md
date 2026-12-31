@@ -43,7 +43,7 @@ Same steps, with the title and URL of the plane:
 | Ki-44-II Hei | Japan, China | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
 | Ki-84 Ko | Japan, China | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
 | La-5FN | USSR, Germany | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
-| Spitfire LF Mk IX | Britain, USA, USSR | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Spitfire LF Mk IX | Britain, USA, USSR, Israel | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
 | Yak-3 | USSR, France | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
 
 ## Rules
