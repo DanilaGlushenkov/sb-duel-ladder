@@ -1,47 +1,113 @@
 {
- "bf-109f-4": [
-  "germany",
-  "Bf 109 F-4",
-  419
- ],
- "bf-109f-1": [
-  "germany",
-  "Bf 109 F-1",
-  394
- ],
- "bf-109g-6": [
-  "germany",
-  "Bf 109 G-6",
-  420
- ],
- "la-5fn": [
-  "ussr",
-  "La-5FN",
-  398.9
- ],
- "yak-3": [
-  "ussr",
-  "Yak-3",
-  413
- ],
- "ki_44_2_hei": [
-  "japan",
-  "Ki-44-II Hei",
-  420
- ],
- "ki_84_ko": [
-  "japan",
-  "Ki-84 Ko",
-  420
- ],
- "spitfire_ix": [
-  "britain",
-  "Spitfire LF Mk IX",
-  416
- ],
- "f4u-1a": [
-  "usa",
-  "F4U-1A",
-  439.8
- ]
+ "bf-109f-4": {
+  "name": "Bf 109 F-4",
+  "speed": 419,
+  "nations": {
+   "germany": [
+    "bf-109f-4"
+   ],
+   "usa": [
+    "bf-109f-4_usa"
+   ],
+   "italy": [
+    "bf-109f-4_hungary"
+   ]
+  }
+ },
+ "bf-109f-1": {
+  "name": "Bf 109 F-1",
+  "speed": 394,
+  "nations": {
+   "germany": [
+    "bf-109f-1"
+   ]
+  }
+ },
+ "bf-109g-6": {
+  "name": "Bf 109 G-6",
+  "speed": 420,
+  "nations": {
+   "germany": [
+    "bf-109g-6"
+   ],
+   "sweden": [
+    "bf-109g-6_finland"
+   ]
+  }
+ },
+ "la-5fn": {
+  "name": "La-5FN",
+  "speed": 398.9,
+  "nations": {
+   "ussr": [
+    "la-5fn"
+   ],
+   "germany": [
+    "la-5fn_luftwaffe"
+   ]
+  }
+ },
+ "yak-3": {
+  "name": "Yak-3",
+  "speed": 413,
+  "nations": {
+   "ussr": [
+    "yak-3"
+   ],
+   "france": [
+    "yak-3_france"
+   ]
+  }
+ },
+ "ki_44_2_hei": {
+  "name": "Ki-44-II Hei",
+  "speed": 420,
+  "nations": {
+   "japan": [
+    "ki_44_2_hei"
+   ],
+   "china": [
+    "ki_44_2_hei_china"
+   ]
+  }
+ },
+ "ki_84_ko": {
+  "name": "Ki-84 Ko",
+  "speed": 420,
+  "nations": {
+   "japan": [
+    "ki_84_ko"
+   ],
+   "china": [
+    "ki_84_ko_china"
+   ]
+  }
+ },
+ "spitfire_ix": {
+  "name": "Spitfire LF Mk IX",
+  "speed": 416,
+  "nations": {
+   "britain": [
+    "spitfire_ix"
+   ],
+   "usa": [
+    "spitfire_ix_usa"
+   ],
+   "ussr": [
+    "spitfire_ix_ussr"
+   ]
+  }
+ },
+ "f4u-1a": {
+  "name": "F4U-1A",
+  "speed": 439.8,
+  "nations": {
+   "usa": [
+    "f4u-1a"
+   ],
+   "japan": [
+    "f4u-1a_japan"
+   ]
+  }
+ }
 }

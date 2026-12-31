@@ -2,9 +2,9 @@
 
 [English](README.md)
 
-> **Бета (v32).** Проверено с ботами, идёт проверка с живыми пилотами. Нашли ошибку? Напишите в игре: OK-DAN.
+> **Бета (v33).** Проверено с ботами, идёт проверка с живыми пилотами. Нашли ошибку? Напишите в игре: OK-DAN.
 
-Дуэли 1 на 1 в симуляторных боях, Курск, от 2 до 16 пилотов. Победил – поднимаешься на арену выше, проиграл – спускаешься ниже. Все летают на одном самолёте.
+Дуэли 1 на 1 в симуляторных боях, Курск, от 2 до 16 пилотов. Победил – поднимаешься на арену выше, проиграл – спускаешься ниже. Все летают на одном самолёте, его можно взять у любой нации, у которой он есть.
 
 ## Самолёт сейчас: **La-5FN**
 
@@ -34,17 +34,17 @@ raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels
 ## Тренировка на другом самолёте
 Те же шаги, но с названием и URL нужного самолёта:
 
-| Самолёт | Название | URL |
-|---|---|---|
-| Bf 109 F-1 | `SB_Duel_Bf109F1` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
-| Bf 109 F-4 | `SB_Duel_Bf109F4` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
-| Bf 109 G-6 | `SB_Duel_Bf109G6` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
-| F4U-1A | `SB_Duel_F4U1A` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
-| Ki-44-II Hei | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
-| Ki-84 Ko | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
-| La-5FN | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
-| Spitfire LF Mk IX | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
-| Yak-3 | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
+| Самолёт | Нации | Название | URL |
+|---|---|---|---|
+| Bf 109 F-1 | Германия | `SB_Duel_Bf109F1` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
+| Bf 109 F-4 | Германия, США, Италия | `SB_Duel_Bf109F4` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
+| Bf 109 G-6 | Германия, Швеция | `SB_Duel_Bf109G6` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
+| F4U-1A | США, Япония | `SB_Duel_F4U1A` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
+| Ki-44-II Hei | Япония, Китай | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
+| Ki-84 Ko | Япония, Китай | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
+| La-5FN | СССР, Германия | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
+| Spitfire LF Mk IX | Британия, США, СССР | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Yak-3 | СССР, Франция | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
 
 ## Правила
 - Старт лоб в лоб: 7 км, барометрическая высота 1500 м, скорость как в официальных дуэлях (примерно 390–440 км/ч истинной, зависит от самолёта). Оружие включается через 35 секунд.

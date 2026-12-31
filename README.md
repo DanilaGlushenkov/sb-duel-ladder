@@ -2,9 +2,9 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v32).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v33).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
-1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane.
+1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane, and you can take it from any nation that has it.
 
 ## Plane now: **La-5FN**
 
@@ -34,17 +34,17 @@ raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels
 ## Train another plane
 Same steps, with the title and URL of the plane:
 
-| Plane | Title | URL |
-|---|---|---|
-| Bf 109 F-1 | `SB_Duel_Bf109F1` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
-| Bf 109 F-4 | `SB_Duel_Bf109F4` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
-| Bf 109 G-6 | `SB_Duel_Bf109G6` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
-| F4U-1A | `SB_Duel_F4U1A` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
-| Ki-44-II Hei | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
-| Ki-84 Ko | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
-| La-5FN | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
-| Spitfire LF Mk IX | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
-| Yak-3 | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
+| Plane | Nations | Title | URL |
+|---|---|---|---|
+| Bf 109 F-1 | Germany | `SB_Duel_Bf109F1` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
+| Bf 109 F-4 | Germany, USA, Italy | `SB_Duel_Bf109F4` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
+| Bf 109 G-6 | Germany, Sweden | `SB_Duel_Bf109G6` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
+| F4U-1A | USA, Japan | `SB_Duel_F4U1A` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
+| Ki-44-II Hei | Japan, China | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
+| Ki-84 Ko | Japan, China | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
+| La-5FN | USSR, Germany | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
+| Spitfire LF Mk IX | Britain, USA, USSR | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Yak-3 | USSR, France | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
 
 ## Rules
 - Start 7 km head-on, 1,500 m, with the start speed of the official duels (about 390–440 km/h true airspeed, depends on the plane). Weapons unlock after 35 seconds.

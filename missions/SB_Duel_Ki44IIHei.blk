@@ -122,6 +122,7 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 ki_44_2_hei:b=yes
+ki_44_2_hei_china:b=yes
 }
 }
 teamB{
@@ -131,6 +132,7 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 ki_44_2_hei:b=yes
+ki_44_2_hei_china:b=yes
 }
 }
 }
@@ -139,6 +141,13 @@ editSlotbar{
 keepOwnUnits:b=no
 country_japan{
 ki_44_2_hei{
+crewSkillsPercent:i=100
+allWeapons:b=yes
+allModifications:b=yes
+}
+}
+country_china{
+ki_44_2_hei_china{
 crewSkillsPercent:i=100
 allWeapons:b=yes
 allModifications:b=yes

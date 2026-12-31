@@ -122,6 +122,7 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 yak-3:b=yes
+yak-3_france:b=yes
 }
 }
 teamB{
@@ -131,6 +132,7 @@ limitedActiveClasses{}
 limitedUnits{}
 unlimitedUnits{
 yak-3:b=yes
+yak-3_france:b=yes
 }
 }
 }
@@ -139,6 +141,13 @@ editSlotbar{
 keepOwnUnits:b=no
 country_ussr{
 yak-3{
+crewSkillsPercent:i=100
+allWeapons:b=yes
+allModifications:b=yes
+}
+}
+country_france{
+yak-3_france{
 crewSkillsPercent:i=100
 allWeapons:b=yes
 allModifications:b=yes
