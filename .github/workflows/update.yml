@@ -1,0 +1,31 @@
+name: Next tournament plane
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      plane:
+        description: "Leave empty for the next tournament, or e.g. yak-3"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        env:
+          PLANE: ${{ github.event.inputs.plane }}
+        run: python3 tools/update.py ${PLANE:+--plane "$PLANE"}
+      - name: Save if changed
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Plane update"
+          git push

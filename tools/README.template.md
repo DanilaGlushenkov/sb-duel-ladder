@@ -1,0 +1,41 @@
+# SB Duel Ladder – War Thunder
+
+1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane.
+
+## Plane now: **@NOW@**
+
+The main link always has the plane of the next official **SB Air 1x1** tournament. It switches by itself after the final.
+
+**Title** (must be exactly this):
+```
+SB_Duel_Ladder
+```
+**URL:**
+```
+@LIVE@
+```
+
+### Next official tournaments
+| Start | Plane | |
+|---|---|---|
+@NEXT@
+
+## How to play
+1. Custom Battles → Create session → Missions by URL → **Add mission**.
+2. Paste the title and the URL from above. The title must match, otherwise the plane is not set.
+3. Click the mission once so that it loads. If the plane has changed, press the round refresh button.
+4. One pilot creates the room in Simulator Battles, the others join. Please spread over both teams.
+
+## Train another plane
+Same steps, with the title and URL of the plane:
+
+| Plane | Title | URL |
+|---|---|---|
+@PLANES@
+
+## Rules
+- Start 7 km head-on, 1,500 m, 300 km/h. Weapons unlock after 35 seconds.
+- A crash before that does not count. After a double kill the same fight starts again.
+- Outside the arena border (6.5 km) you have 15 seconds to come back.
+
+Fan project, not connected with Gaijin.

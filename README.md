@@ -1,0 +1,50 @@
+# SB Duel Ladder – War Thunder
+
+1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane.
+
+## Plane now: **La-5FN**
+
+The main link always has the plane of the next official **SB Air 1x1** tournament. It switches by itself after the final.
+
+**Title** (must be exactly this):
+```
+SB_Duel_Ladder
+```
+**URL:**
+```
+https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ladder.blk
+```
+
+### Next official tournaments
+| Start | Plane | |
+|---|---|---|
+| Wed 06 Jan 2027, 17:50 UTC | **La-5FN** | [details](https://tss.warthunder.com/index.php?action=tournament&id=26754) |
+| Sat 09 Jan 2027, 12:50 UTC | **Ki-44-II Hei** | [details](https://tss.warthunder.com/index.php?action=tournament&id=26776) |
+
+## How to play
+1. Custom Battles → Create session → Missions by URL → **Add mission**.
+2. Paste the title and the URL from above. The title must match, otherwise the plane is not set.
+3. Click the mission once so that it loads. If the plane has changed, press the round refresh button.
+4. One pilot creates the room in Simulator Battles, the others join. Please spread over both teams.
+
+## Train another plane
+Same steps, with the title and URL of the plane:
+
+| Plane | Title | URL |
+|---|---|---|
+| Bf 109 F-1 | `SB_Duel_Bf109F1` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
+| Bf 109 F-4 | `SB_Duel_Bf109F4` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
+| Bf 109 G-6 | `SB_Duel_Bf109G6` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
+| F4U-1A | `SB_Duel_F4U1A` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
+| Ki-44-II Hei | `SB_Duel_Ki44IIHei` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
+| Ki-84 Ko | `SB_Duel_Ki84Ko` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
+| La-5FN | `SB_Duel_La5FN` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
+| Spitfire LF Mk IX | `SB_Duel_SpitfireLFMkIX` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Yak-3 | `SB_Duel_Yak3` | `https://raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
+
+## Rules
+- Start 7 km head-on, 1,500 m, 300 km/h. Weapons unlock after 35 seconds.
+- A crash before that does not count. After a double kill the same fight starts again.
+- Outside the arena border (6.5 km) you have 15 seconds to come back.
+
+Fan project, not connected with Gaijin.
