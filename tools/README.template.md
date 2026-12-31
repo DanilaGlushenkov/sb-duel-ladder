@@ -22,7 +22,7 @@ SB_Duel_Ladder
 
 ## How to play
 1. Custom Battles → Create session → Missions by URL → **Add mission**.
-2. Paste the title and the URL from above. The title must match, otherwise the plane is not set.
+2. Paste the title and the URL from above. The title must match, otherwise the plane is not set. Paste the URL **without** `https://`, exactly as shown. With it the game says "Mission download failed".
 3. Click the mission once so that it loads. If the plane has changed, press the round refresh button.
 4. One pilot creates the room in Simulator Battles, the others join. Please spread over both teams.
 

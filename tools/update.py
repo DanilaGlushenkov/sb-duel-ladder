@@ -51,7 +51,8 @@ def main():
     for p,(land,name) in planes.items(): save(os.path.join(OUT,title(name)+".blk"),mission(p,land,name,title(name)))
     p=state["plane"]; save(os.path.join(OUT,LIVE+".blk"),mission(p,*planes[p],LIVE))
     save(os.path.join(T,"planes.json"),json.dumps(planes,indent=1,ensure_ascii=False)+"\n"); save(os.path.join(T,"state.json"),json.dumps(state,indent=1)+"\n")
-    raw=f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY','DanilaGlushenkov/sb-duel-ladder')}/main/missions/"
+    # no https:// on purpose: the game sends POST, GitHub refuses it (403); via http it is redirected and becomes a normal GET
+    raw=f"raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY','DanilaGlushenkov/sb-duel-ladder')}/main/missions/"
     day=lambda t:datetime.datetime.fromtimestamp(t,datetime.timezone.utc).strftime("%a %d %b %Y, %H:%M UTC")
     R=open(os.path.join(T,"README.template.md"),encoding="utf-8").read()
     R=R.replace("@NOW@",planes[p][1]).replace("@LIVE@",raw+LIVE+".blk")
