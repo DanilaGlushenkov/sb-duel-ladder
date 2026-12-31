@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v35).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v36).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane, and you can take it from any nation that has it.
 
@@ -49,6 +49,6 @@ Same steps, with the title and URL of the plane:
 ## Rules
 - Start 7 km head-on, 1,500 m, with the start speed of the official duels (about 390–440 km/h true airspeed, depends on the plane). Weapons unlock after 35 seconds.
 - A crash before that does not count. After a double kill the same fight starts again.
-- Outside the arena border (6.5 km) you have 15 seconds to come back.
+- Whoever crosses the arena border first (6.5 km from the centre) loses at once.
 
 Fan project, not connected with Gaijin.
