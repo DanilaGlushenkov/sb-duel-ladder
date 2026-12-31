@@ -41966,7 +41966,7 @@ object_type:t="isActive"
 }
 structures{
 name:t="o0"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6164, 204, 1600]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [6164, 228, 1600]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -41976,7 +41976,7 @@ way{}
 }
 structures{
 name:t="o1"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6219, 203, 1600]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [6219, 227, 1600]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -41986,7 +41986,7 @@ way{}
 }
 structures{
 name:t="o2"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6087, 204, 1787]]
+tm:m=[[-0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, -0.707] [6087, 228, 1787]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -41996,7 +41996,7 @@ way{}
 }
 structures{
 name:t="o3"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6126, 204, 1826]]
+tm:m=[[-0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, -0.707] [6126, 228, 1826]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42006,7 +42006,7 @@ way{}
 }
 structures{
 name:t="o4"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 203, 1864]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 227, 1864]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42016,7 +42016,7 @@ way{}
 }
 structures{
 name:t="o5"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 202, 1919]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 226, 1919]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42026,7 +42026,7 @@ way{}
 }
 structures{
 name:t="o6"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5713, 201, 1787]]
+tm:m=[[0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, 0.707] [5713, 225, 1787]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42036,7 +42036,7 @@ way{}
 }
 structures{
 name:t="o7"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5674, 201, 1826]]
+tm:m=[[0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, 0.707] [5674, 225, 1826]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42046,7 +42046,7 @@ way{}
 }
 structures{
 name:t="o8"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5636, 201, 1600]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5636, 225, 1600]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42056,7 +42056,7 @@ way{}
 }
 structures{
 name:t="o9"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5581, 202, 1600]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5581, 226, 1600]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42066,7 +42066,7 @@ way{}
 }
 structures{
 name:t="o10"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5713, 201, 1413]]
+tm:m=[[-0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, -0.707] [5713, 225, 1413]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42076,7 +42076,7 @@ way{}
 }
 structures{
 name:t="o11"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5674, 200, 1374]]
+tm:m=[[-0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, -0.707] [5674, 224, 1374]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42086,7 +42086,7 @@ way{}
 }
 structures{
 name:t="o12"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 202, 1336]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 226, 1336]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42096,7 +42096,7 @@ way{}
 }
 structures{
 name:t="o13"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 201, 1281]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5900, 225, 1281]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42106,7 +42106,7 @@ way{}
 }
 structures{
 name:t="o14"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6087, 203, 1413]]
+tm:m=[[0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, 0.707] [6087, 227, 1413]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42116,7 +42116,7 @@ way{}
 }
 structures{
 name:t="o15"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6126, 202, 1374]]
+tm:m=[[0.707, 0, 0.707] [0, 1, 0] [-0.707, 0, 0.707] [6126, 226, 1374]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42126,7 +42126,7 @@ way{}
 }
 structures{
 name:t="o16"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4878, 199, 2200]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4878, 223, 2200]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42136,7 +42136,7 @@ way{}
 }
 structures{
 name:t="o17"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4922, 195, 2500]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4922, 219, 2500]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42146,7 +42146,7 @@ way{}
 }
 structures{
 name:t="o18"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4878, 197, 2800]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4878, 221, 2800]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42156,7 +42156,7 @@ way{}
 }
 structures{
 name:t="o19"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4922, 199, 3100]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4922, 223, 3100]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42166,7 +42166,7 @@ way{}
 }
 structures{
 name:t="o20"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4878, 199, 3400]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4878, 223, 3400]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42176,7 +42176,7 @@ way{}
 }
 structures{
 name:t="o21"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4922, 199, 3700]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4922, 223, 3700]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42186,7 +42186,7 @@ way{}
 }
 structures{
 name:t="o22"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4878, 198, 4000]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4878, 222, 4000]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42196,7 +42196,7 @@ way{}
 }
 structures{
 name:t="o23"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [4922, 195, 4300]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [4922, 219, 4300]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42206,7 +42206,7 @@ way{}
 }
 structures{
 name:t="o24"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5880, 183, 3700]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5880, 207, 3700]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42216,7 +42216,7 @@ way{}
 }
 structures{
 name:t="o25"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5920, 183, 3700]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5920, 207, 3700]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42226,7 +42226,7 @@ way{}
 }
 structures{
 name:t="o26"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5880, 185, 3100]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5880, 209, 3100]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
@@ -42236,7 +42236,7 @@ way{}
 }
 structures{
 name:t="o27"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5920, 187, 3100]]
+tm:m=[[0, 0, 1] [0, 1, 0] [-1, 0, 0] [5920, 211, 3100]]
 unit_class:t="airshow_buoy"
 props{
 army:i=0
