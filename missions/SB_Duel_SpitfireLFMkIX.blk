@@ -32,8 +32,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB Duel Ladder v30 Spitfire LF Mk IX"
-locDesc:t="1v1 duel ladder for up to 16 pilots in the Spitfire LF Mk IX. Win and go up, lose and go down. Press To Battle once and the mission does the rest."
+locName:t="SB DUELS 1v1 | Spitfire LF Mk IX | Win and climb! | All pilots welcome"
+locDesc:t="Welcome! Join any time, pick a team and press To Battle. You get your own 1v1 fight in the Spitfire LF Mk IX, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Win and climb to the next arena. Lose and fight again one arena lower. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
