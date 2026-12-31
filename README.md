@@ -1,4 +1,6 @@
-# SB Duel Ladder – War Thunder
+# SB Duels 1v1 – War Thunder
+
+[Инструкция на русском](README.ru.md)
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane.
 
@@ -8,11 +10,11 @@ The main link always has the plane of the next official **SB Air 1x1** tournamen
 
 **Title** (must be exactly this):
 ```
-SB_Duel_Ladder
+SB_Duels_1v1_Join_Now
 ```
 **URL:**
 ```
-raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ladder.blk
+raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels_1v1_Join_Now.blk
 ```
 
 ### Next official tournaments

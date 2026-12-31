@@ -1,4 +1,4 @@
-"""Builds the duel ladder missions and keeps SB_Duel_Ladder.blk on the plane of the next official SB Air 1x1 tournament.
+"""Builds the duel ladder missions and keeps SB_Duels_1v1_Join_Now.blk on the plane of the next official SB Air 1x1 tournament.
 
   python tools/update.py                 look at tss.warthunder.com, switch if needed
   python tools/update.py --plane yak-3   choose the plane by hand
@@ -6,7 +6,7 @@
 """
 import argparse, datetime, json, os, re, sys, time, urllib.parse, urllib.request
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT=os.path.join(ROOT,"missions"); T=os.path.join(ROOT,"tools")
-SITE="https://tss.warthunder.com/"; LIVE="SB_Duel_Ladder"; LIMIT=512*1024
+SITE="https://tss.warthunder.com/"; LIVE="SB_Duels_1v1_Join_Now"; OLD="SB_Duel_Ladder"; LIMIT=512*1024
 load=lambda n,d:json.load(open(os.path.join(T,n),encoding="utf-8")) if os.path.exists(os.path.join(T,n)) else d
 def save(path,text):
     if os.path.exists(path) and open(path,encoding="utf-8",newline="").read()==text: return
@@ -57,14 +57,20 @@ def main():
         state["next"]=nxt
     os.makedirs(OUT,exist_ok=True)
     for p,(land,name) in planes.items(): save(os.path.join(OUT,title(name)+".blk"),mission(p,land,name,title(name)))
-    p=state["plane"]; save(os.path.join(OUT,LIVE+".blk"),mission(p,*planes[p],LIVE))
+    p=state["plane"]; 
+    for t in (LIVE,OLD): save(os.path.join(OUT,t+".blk"),mission(p,*planes[p],t))      # OLD = first link, still in use by some players
     save(os.path.join(T,"planes.json"),json.dumps(planes,indent=1,ensure_ascii=False)+"\n"); save(os.path.join(T,"state.json"),json.dumps(state,indent=1)+"\n")
     # no https:// on purpose: the game sends POST, GitHub refuses it (403); via http it is redirected and becomes a normal GET
     raw=f"raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY','DanilaGlushenkov/sb-duel-ladder')}/main/missions/"
-    day=lambda t:datetime.datetime.fromtimestamp(t,datetime.timezone.utc).strftime("%a %d %b %Y, %H:%M UTC")
-    R=open(os.path.join(T,"README.template.md"),encoding="utf-8").read()
-    R=R.replace("@NOW@",planes[p][1]).replace("@LIVE@",raw+LIVE+".blk")
-    R=R.replace("@NEXT@","\n".join(f"| {day(x['start'])} | {'**'+planes[x['plane']][1]+'**' if x['plane'] else 'not published yet'} | [details]({SITE}index.php?action=tournament&id={x['id']}) |" for x in state["next"]) or "| not published yet | | |")
-    R=R.replace("@PLANES@","\n".join(f"| {n} | `{title(n)}` | `{raw}{title(n)}.blk` |" for _,(l,n) in sorted(planes.items(),key=lambda q:q[1][1])))
-    save(os.path.join(ROOT,"README.md"),R); print("live plane:",planes[p][1])
+    utc=lambda t,h=0:datetime.datetime.fromtimestamp(t+h*3600,datetime.timezone.utc)
+    def day_en(t): return utc(t).strftime("%a %d %b %Y, %H:%M UTC")
+    def day_ru(t):
+        d=utc(t,3); return f"{'пн вт ср чт пт сб вс'.split()[d.weekday()]} {d:%d.%m.%Y, %H:%M} МСК"
+    for src,dst,day,none,link in (("README.template.md","README.md",day_en,"not published yet","details"),("README.ru.template.md","README.ru.md",day_ru,"ещё не объявлен","подробнее")):
+        R=open(os.path.join(T,src),encoding="utf-8").read()
+        rows="\n".join(f"| {day(x['start'])} | {'**'+planes[x['plane']][1]+'**' if x['plane'] else none} | [{link}]({SITE}index.php?action=tournament&id={x['id']}) |" for x in state["next"]) or f"| {none} | | |"
+        table="\n".join(f"| {n} | `{title(n)}` | `{raw}{title(n)}.blk` |" for _,(l,n) in sorted(planes.items(),key=lambda q:q[1][1]))
+        for k,v in(("@NOW@",planes[p][1]),("@TITLE@",LIVE),("@LIVE@",raw+LIVE+".blk"),("@NEXT@",rows),("@PLANES@",table)): R=R.replace(k,v)
+        save(os.path.join(ROOT,dst),R)
+    print("live plane:",planes[p][1])
 if __name__=="__main__": main()

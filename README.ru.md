@@ -1,0 +1,52 @@
+# SB Duels 1v1 – дуэли в War Thunder
+
+[English](README.md)
+
+Дуэли 1 на 1 в симуляторных боях, Курск, от 2 до 16 пилотов. Победил – поднимаешься на арену выше, проиграл – спускаешься ниже. Все летают на одном самолёте.
+
+## Самолёт сейчас: **La-5FN**
+
+По основной ссылке всегда самолёт следующего официального турнира **SB Air 1x1**. После финала он меняется сам.
+
+**Название** (точно так):
+```
+SB_Duels_1v1_Join_Now
+```
+**URL:**
+```
+raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels_1v1_Join_Now.blk
+```
+
+### Ближайшие официальные турниры
+| Начало | Самолёт | |
+|---|---|---|
+| ср 06.01.2027, 20:50 МСК | **La-5FN** | [подробнее](https://tss.warthunder.com/index.php?action=tournament&id=26754) |
+| сб 09.01.2027, 15:50 МСК | **Ki-44-II Hei** | [подробнее](https://tss.warthunder.com/index.php?action=tournament&id=26776) |
+
+## Как играть
+1. Полигон → Создать сессию → Миссии по URL → **Добавить миссию**.
+2. Вставьте название и URL. Название должно совпадать, иначе самолёт не выставится. URL вставляйте **без** `https://`, иначе миссия не загрузится.
+3. Нажмите на миссию один раз, чтобы она загрузилась. Если самолёт сменился, нажмите круглую кнопку обновления.
+4. Один пилот создаёт комнату в симуляторных боях, остальные заходят, поровну в обе команды.
+
+## Тренировка на другом самолёте
+Те же шаги, но с названием и URL нужного самолёта:
+
+| Самолёт | Название | URL |
+|---|---|---|
+| Bf 109 F-1 | `SB_Duel_Bf109F1` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F1.blk` |
+| Bf 109 F-4 | `SB_Duel_Bf109F4` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109F4.blk` |
+| Bf 109 G-6 | `SB_Duel_Bf109G6` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Bf109G6.blk` |
+| F4U-1A | `SB_Duel_F4U1A` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_F4U1A.blk` |
+| Ki-44-II Hei | `SB_Duel_Ki44IIHei` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki44IIHei.blk` |
+| Ki-84 Ko | `SB_Duel_Ki84Ko` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Ki84Ko.blk` |
+| La-5FN | `SB_Duel_La5FN` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_La5FN.blk` |
+| Spitfire LF Mk IX | `SB_Duel_SpitfireLFMkIX` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_SpitfireLFMkIX.blk` |
+| Yak-3 | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
+
+## Правила
+- Старт лоб в лоб: 7 км, высота 1500 м, 300 км/ч. Оружие включается через 35 секунд.
+- Крушение до этого не считается. Если сбили друг друга, тот же бой начинается заново.
+- За границей арены (6,5 км) есть 15 секунд, чтобы вернуться.
+
+Фанатский проект, не связан с Gaijin.
