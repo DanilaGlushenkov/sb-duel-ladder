@@ -32,7 +32,7 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | La-5FN | Pilotage course while you wait | TEST"
+locName:t="SB DUELS 1v1 | La-5FN | Balloon track while you wait | TEST"
 locDesc:t="Welcome! Join any time, pick a team and press To Battle. You get your own 1v1 fight in the La-5FN, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Win and climb to the next arena. Lose and fight again one arena lower. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
@@ -165,107 +165,107 @@ showAirMap:b=yes
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zbb"
-lookAt:t="zbc"
+target:t="za5"
+lookAt:t="za6"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zbc"
-lookAt:t="zbb"
+target:t="za6"
+lookAt:t="za5"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zbj"
-lookAt:t="zbk"
+target:t="zbd"
+lookAt:t="zbe"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zbk"
-lookAt:t="zbj"
+target:t="zbe"
+lookAt:t="zbd"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zbr"
-lookAt:t="zbs"
+target:t="zbl"
+lookAt:t="zbm"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zbs"
-lookAt:t="zbr"
+target:t="zbm"
+lookAt:t="zbl"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zbz"
-lookAt:t="zb0"
+target:t="zbt"
+lookAt:t="zbu"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zb0"
-lookAt:t="zbz"
+target:t="zbu"
+lookAt:t="zbt"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zb7"
-lookAt:t="zb8"
+target:t="zb1"
+lookAt:t="zb2"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zb8"
-lookAt:t="zb7"
+target:t="zb2"
+lookAt:t="zb1"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zcf"
-lookAt:t="zcg"
+target:t="zb9"
+lookAt:t="zca"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zcg"
-lookAt:t="zcf"
+target:t="zca"
+lookAt:t="zb9"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zcn"
-lookAt:t="zco"
+target:t="zch"
+lookAt:t="zci"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zco"
-lookAt:t="zcn"
+target:t="zci"
+lookAt:t="zch"
 }
 icon{
 icontype:t="fighter"
 side:t="ally"
-target:t="zcv"
-lookAt:t="zcw"
+target:t="zcp"
+lookAt:t="zcq"
 }
 icon{
 icontype:t="fighter"
 side:t="enemy"
-target:t="zcw"
-lookAt:t="zcv"
+target:t="zcq"
+lookAt:t="zcp"
 }
 icon{
 icontype:t="fighter"
 side:t="neutral"
 target:t="zac"
-lookAt:t="zc5"
+lookAt:t="zcz"
 }
 battleArea{
-target:t="zc4"
+target:t="zcy"
 }
 }
 }
@@ -3626,7 +3626,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh2"
+var_value:t="vh0"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3661,7 +3661,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh2"
+var_value:t="vh0"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3696,7 +3696,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh2"
+var_value:t="vh0"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3707,7 +3707,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zba"
+target:t="za4"
 }
 }
 actions{
@@ -3732,7 +3732,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh3"
+var_value:t="vh1"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3767,7 +3767,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh3"
+var_value:t="vh1"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3802,7 +3802,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh3"
+var_value:t="vh1"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3813,7 +3813,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zbi"
+target:t="zbc"
 }
 }
 actions{
@@ -3838,7 +3838,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh4"
+var_value:t="vh2"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3873,7 +3873,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh4"
+var_value:t="vh2"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3908,7 +3908,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh4"
+var_value:t="vh2"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3919,7 +3919,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zbq"
+target:t="zbk"
 }
 }
 actions{
@@ -3944,7 +3944,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh5"
+var_value:t="vh3"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -3979,7 +3979,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh5"
+var_value:t="vh3"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4014,7 +4014,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh5"
+var_value:t="vh3"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4025,7 +4025,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zby"
+target:t="zbs"
 }
 }
 actions{
@@ -4050,7 +4050,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh6"
+var_value:t="vh4"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4085,7 +4085,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh6"
+var_value:t="vh4"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4120,7 +4120,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh6"
+var_value:t="vh4"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4131,7 +4131,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zb6"
+target:t="zb0"
 }
 }
 actions{
@@ -4156,7 +4156,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh7"
+var_value:t="vh5"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4191,7 +4191,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh7"
+var_value:t="vh5"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4226,7 +4226,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh7"
+var_value:t="vh5"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4237,7 +4237,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zce"
+target:t="zb8"
 }
 }
 actions{
@@ -4262,7 +4262,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh8"
+var_value:t="vh6"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4297,7 +4297,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh8"
+var_value:t="vh6"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4332,7 +4332,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh8"
+var_value:t="vh6"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4343,7 +4343,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zcm"
+target:t="zcg"
 }
 }
 actions{
@@ -4368,7 +4368,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh9"
+var_value:t="vh7"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4403,7 +4403,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh9"
+var_value:t="vh7"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4438,7 +4438,7 @@ time:r=0.4
 }
 conditions{
 varCompareInt{
-var_value:t="vh9"
+var_value:t="vh7"
 value:i=1
 comparasion_func:t="equal"
 }
@@ -4449,7 +4449,7 @@ check_players:t="any"
 object_marking:i=0
 target_type:t="isAlive"
 check_period:r=1
-target:t="zcu"
+target:t="zco"
 }
 }
 actions{
@@ -4989,20 +4989,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=12
 target_marking:i=17
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=12
 target_marking:i=18
 target:t="pl"
 target_type:t="isMarked"
@@ -5033,7 +5033,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="za9"
+target:t="za3"
 }
 }
 actions{
@@ -5067,7 +5067,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zbh"
+target:t="zbb"
 }
 }
 actions{
@@ -5101,7 +5101,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zbp"
+target:t="zbj"
 }
 }
 actions{
@@ -5135,7 +5135,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zbx"
+target:t="zbr"
 }
 }
 actions{
@@ -5169,7 +5169,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zb5"
+target:t="zbz"
 }
 }
 actions{
@@ -5203,7 +5203,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zcd"
+target:t="zb7"
 }
 }
 actions{
@@ -5237,7 +5237,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zcl"
+target:t="zcf"
 }
 }
 actions{
@@ -5271,7 +5271,7 @@ object_type:t="isMarked"
 object_marking:i=18
 check_objects:t="any"
 object:t="pla"
-target:t="zct"
+target:t="zcn"
 }
 }
 actions{
@@ -5401,7 +5401,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=1
-target:t="zbb"
+target:t="za5"
 }
 unitRespawn{
 delay:r=1
@@ -5409,7 +5409,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=2
-target:t="zbc"
+target:t="za6"
 }
 wait{
 time:r=1.3
@@ -5457,7 +5457,7 @@ object_type:t="isMarked"
 object_marking:i=1
 check_objects:t="any"
 object:t="pla"
-target:t="zba"
+target:t="za4"
 }
 }
 actions{
@@ -5496,7 +5496,7 @@ object_type:t="isMarked"
 object_marking:i=1
 check_objects:t="any"
 object:t="pla"
-target:t="za9"
+target:t="za3"
 }
 }
 actions{
@@ -5668,7 +5668,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=1
-target:t="zbb"
+target:t="za5"
 }
 unitSetProperties{
 object:t="pl"
@@ -5794,7 +5794,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh2"
+var:t="vh0"
 }
 wait{
 time:r=1.5
@@ -5838,7 +5838,7 @@ object_type:t="isMarked"
 object_marking:i=2
 check_objects:t="any"
 object:t="pla"
-target:t="zba"
+target:t="za4"
 }
 }
 actions{
@@ -5877,7 +5877,7 @@ object_type:t="isMarked"
 object_marking:i=2
 check_objects:t="any"
 object:t="pla"
-target:t="za9"
+target:t="za3"
 }
 }
 actions{
@@ -6049,7 +6049,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=2
-target:t="zbc"
+target:t="za6"
 }
 unitSetProperties{
 object:t="pl"
@@ -6175,7 +6175,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh2"
+var:t="vh0"
 }
 wait{
 time:r=1.5
@@ -7433,20 +7433,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=1
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=2
 target:t="pl"
 target_type:t="isMarked"
@@ -7561,7 +7561,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh2"
+var:t="vh0"
 }
 wait{
 time:r=0.3
@@ -7983,7 +7983,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh2"
+var:t="vh0"
 }
 varSetInt{
 value:i=0
@@ -8030,7 +8030,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh2"
+var:t="vh0"
 }
 wait{
 time:r=0.5
@@ -8352,7 +8352,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh2"
+var:t="vh0"
 }
 wait{
 time:r=0.3
@@ -8448,7 +8448,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=3
-target:t="zbj"
+target:t="zbd"
 }
 unitRespawn{
 delay:r=1
@@ -8456,7 +8456,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=4
-target:t="zbk"
+target:t="zbe"
 }
 wait{
 time:r=1.3
@@ -8504,7 +8504,7 @@ object_type:t="isMarked"
 object_marking:i=3
 check_objects:t="any"
 object:t="pla"
-target:t="zbi"
+target:t="zbc"
 }
 }
 actions{
@@ -8543,7 +8543,7 @@ object_type:t="isMarked"
 object_marking:i=3
 check_objects:t="any"
 object:t="pla"
-target:t="zbh"
+target:t="zbb"
 }
 }
 actions{
@@ -8715,7 +8715,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=3
-target:t="zbj"
+target:t="zbd"
 }
 unitSetProperties{
 object:t="pl"
@@ -8841,7 +8841,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh3"
+var:t="vh1"
 }
 wait{
 time:r=1.5
@@ -8885,7 +8885,7 @@ object_type:t="isMarked"
 object_marking:i=4
 check_objects:t="any"
 object:t="pla"
-target:t="zbi"
+target:t="zbc"
 }
 }
 actions{
@@ -8924,7 +8924,7 @@ object_type:t="isMarked"
 object_marking:i=4
 check_objects:t="any"
 object:t="pla"
-target:t="zbh"
+target:t="zbb"
 }
 }
 actions{
@@ -9096,7 +9096,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=4
-target:t="zbk"
+target:t="zbe"
 }
 unitSetProperties{
 object:t="pl"
@@ -9222,7 +9222,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh3"
+var:t="vh1"
 }
 wait{
 time:r=1.5
@@ -10480,20 +10480,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=3
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=4
 target:t="pl"
 target_type:t="isMarked"
@@ -10618,7 +10618,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh3"
+var:t="vh1"
 }
 wait{
 time:r=0.3
@@ -11141,7 +11141,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh3"
+var:t="vh1"
 }
 varSetInt{
 value:i=0
@@ -11188,7 +11188,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh3"
+var:t="vh1"
 }
 wait{
 time:r=0.5
@@ -11571,7 +11571,7 @@ var:t="vbx"
 }
 varSetInt{
 value:i=1
-var:t="vh3"
+var:t="vh1"
 }
 varSetInt{
 value:i=0
@@ -11699,7 +11699,7 @@ var:t="vbz"
 }
 varSetInt{
 value:i=1
-var:t="vh3"
+var:t="vh1"
 }
 varSetInt{
 value:i=0
@@ -11766,7 +11766,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh3"
+var:t="vh1"
 }
 wait{
 time:r=0.3
@@ -11862,7 +11862,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=5
-target:t="zbr"
+target:t="zbl"
 }
 unitRespawn{
 delay:r=1
@@ -11870,7 +11870,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=6
-target:t="zbs"
+target:t="zbm"
 }
 wait{
 time:r=1.3
@@ -11918,7 +11918,7 @@ object_type:t="isMarked"
 object_marking:i=5
 check_objects:t="any"
 object:t="pla"
-target:t="zbq"
+target:t="zbk"
 }
 }
 actions{
@@ -11957,7 +11957,7 @@ object_type:t="isMarked"
 object_marking:i=5
 check_objects:t="any"
 object:t="pla"
-target:t="zbp"
+target:t="zbj"
 }
 }
 actions{
@@ -12129,7 +12129,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=5
-target:t="zbr"
+target:t="zbl"
 }
 unitSetProperties{
 object:t="pl"
@@ -12255,7 +12255,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh4"
+var:t="vh2"
 }
 wait{
 time:r=1.5
@@ -12299,7 +12299,7 @@ object_type:t="isMarked"
 object_marking:i=6
 check_objects:t="any"
 object:t="pla"
-target:t="zbq"
+target:t="zbk"
 }
 }
 actions{
@@ -12338,7 +12338,7 @@ object_type:t="isMarked"
 object_marking:i=6
 check_objects:t="any"
 object:t="pla"
-target:t="zbp"
+target:t="zbj"
 }
 }
 actions{
@@ -12510,7 +12510,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=6
-target:t="zbs"
+target:t="zbm"
 }
 unitSetProperties{
 object:t="pl"
@@ -12636,7 +12636,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh4"
+var:t="vh2"
 }
 wait{
 time:r=1.5
@@ -13894,20 +13894,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=5
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=6
 target:t="pl"
 target_type:t="isMarked"
@@ -14042,7 +14042,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh4"
+var:t="vh2"
 }
 wait{
 time:r=0.3
@@ -14585,7 +14585,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh4"
+var:t="vh2"
 }
 varSetInt{
 value:i=0
@@ -14632,7 +14632,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh4"
+var:t="vh2"
 }
 wait{
 time:r=0.5
@@ -15005,7 +15005,7 @@ var:t="vcf"
 }
 varSetInt{
 value:i=1
-var:t="vh4"
+var:t="vh2"
 }
 varSetInt{
 value:i=0
@@ -15128,7 +15128,7 @@ var:t="vch"
 }
 varSetInt{
 value:i=1
-var:t="vh4"
+var:t="vh2"
 }
 varSetInt{
 value:i=0
@@ -15200,7 +15200,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh4"
+var:t="vh2"
 }
 wait{
 time:r=0.3
@@ -15296,7 +15296,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=7
-target:t="zbz"
+target:t="zbt"
 }
 unitRespawn{
 delay:r=1
@@ -15304,7 +15304,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=8
-target:t="zb0"
+target:t="zbu"
 }
 wait{
 time:r=1.3
@@ -15352,7 +15352,7 @@ object_type:t="isMarked"
 object_marking:i=7
 check_objects:t="any"
 object:t="pla"
-target:t="zby"
+target:t="zbs"
 }
 }
 actions{
@@ -15391,7 +15391,7 @@ object_type:t="isMarked"
 object_marking:i=7
 check_objects:t="any"
 object:t="pla"
-target:t="zbx"
+target:t="zbr"
 }
 }
 actions{
@@ -15563,7 +15563,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=7
-target:t="zbz"
+target:t="zbt"
 }
 unitSetProperties{
 object:t="pl"
@@ -15689,7 +15689,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh5"
+var:t="vh3"
 }
 wait{
 time:r=1.5
@@ -15733,7 +15733,7 @@ object_type:t="isMarked"
 object_marking:i=8
 check_objects:t="any"
 object:t="pla"
-target:t="zby"
+target:t="zbs"
 }
 }
 actions{
@@ -15772,7 +15772,7 @@ object_type:t="isMarked"
 object_marking:i=8
 check_objects:t="any"
 object:t="pla"
-target:t="zbx"
+target:t="zbr"
 }
 }
 actions{
@@ -15944,7 +15944,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=8
-target:t="zb0"
+target:t="zbu"
 }
 unitSetProperties{
 object:t="pl"
@@ -16070,7 +16070,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh5"
+var:t="vh3"
 }
 wait{
 time:r=1.5
@@ -17328,20 +17328,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=7
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=8
 target:t="pl"
 target_type:t="isMarked"
@@ -17486,7 +17486,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh5"
+var:t="vh3"
 }
 wait{
 time:r=0.3
@@ -18049,7 +18049,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh5"
+var:t="vh3"
 }
 varSetInt{
 value:i=0
@@ -18096,7 +18096,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh5"
+var:t="vh3"
 }
 wait{
 time:r=0.5
@@ -18459,7 +18459,7 @@ var:t="vcx"
 }
 varSetInt{
 value:i=1
-var:t="vh5"
+var:t="vh3"
 }
 varSetInt{
 value:i=0
@@ -18577,7 +18577,7 @@ var:t="vcz"
 }
 varSetInt{
 value:i=1
-var:t="vh5"
+var:t="vh3"
 }
 varSetInt{
 value:i=0
@@ -18654,7 +18654,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh5"
+var:t="vh3"
 }
 wait{
 time:r=0.3
@@ -18750,7 +18750,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=9
-target:t="zb7"
+target:t="zb1"
 }
 unitRespawn{
 delay:r=1
@@ -18758,7 +18758,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=10
-target:t="zb8"
+target:t="zb2"
 }
 wait{
 time:r=1.3
@@ -18806,7 +18806,7 @@ object_type:t="isMarked"
 object_marking:i=9
 check_objects:t="any"
 object:t="pla"
-target:t="zb6"
+target:t="zb0"
 }
 }
 actions{
@@ -18845,7 +18845,7 @@ object_type:t="isMarked"
 object_marking:i=9
 check_objects:t="any"
 object:t="pla"
-target:t="zb5"
+target:t="zbz"
 }
 }
 actions{
@@ -19017,7 +19017,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=9
-target:t="zb7"
+target:t="zb1"
 }
 unitSetProperties{
 object:t="pl"
@@ -19143,7 +19143,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh6"
+var:t="vh4"
 }
 wait{
 time:r=1.5
@@ -19187,7 +19187,7 @@ object_type:t="isMarked"
 object_marking:i=10
 check_objects:t="any"
 object:t="pla"
-target:t="zb6"
+target:t="zb0"
 }
 }
 actions{
@@ -19226,7 +19226,7 @@ object_type:t="isMarked"
 object_marking:i=10
 check_objects:t="any"
 object:t="pla"
-target:t="zb5"
+target:t="zbz"
 }
 }
 actions{
@@ -19398,7 +19398,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=10
-target:t="zb8"
+target:t="zb2"
 }
 unitSetProperties{
 object:t="pl"
@@ -19524,7 +19524,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh6"
+var:t="vh4"
 }
 wait{
 time:r=1.5
@@ -20782,20 +20782,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=9
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=10
 target:t="pl"
 target_type:t="isMarked"
@@ -20950,7 +20950,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh6"
+var:t="vh4"
 }
 wait{
 time:r=0.3
@@ -21533,7 +21533,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh6"
+var:t="vh4"
 }
 varSetInt{
 value:i=0
@@ -21580,7 +21580,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh6"
+var:t="vh4"
 }
 wait{
 time:r=0.5
@@ -21933,7 +21933,7 @@ var:t="vdf"
 }
 varSetInt{
 value:i=1
-var:t="vh6"
+var:t="vh4"
 }
 varSetInt{
 value:i=0
@@ -22046,7 +22046,7 @@ var:t="vdh"
 }
 varSetInt{
 value:i=1
-var:t="vh6"
+var:t="vh4"
 }
 varSetInt{
 value:i=0
@@ -22128,7 +22128,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh6"
+var:t="vh4"
 }
 wait{
 time:r=0.3
@@ -22224,7 +22224,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=11
-target:t="zcf"
+target:t="zb9"
 }
 unitRespawn{
 delay:r=1
@@ -22232,7 +22232,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=12
-target:t="zcg"
+target:t="zca"
 }
 wait{
 time:r=1.3
@@ -22280,7 +22280,7 @@ object_type:t="isMarked"
 object_marking:i=11
 check_objects:t="any"
 object:t="pla"
-target:t="zce"
+target:t="zb8"
 }
 }
 actions{
@@ -22319,7 +22319,7 @@ object_type:t="isMarked"
 object_marking:i=11
 check_objects:t="any"
 object:t="pla"
-target:t="zcd"
+target:t="zb7"
 }
 }
 actions{
@@ -22491,7 +22491,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=11
-target:t="zcf"
+target:t="zb9"
 }
 unitSetProperties{
 object:t="pl"
@@ -22617,7 +22617,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh7"
+var:t="vh5"
 }
 wait{
 time:r=1.5
@@ -22661,7 +22661,7 @@ object_type:t="isMarked"
 object_marking:i=12
 check_objects:t="any"
 object:t="pla"
-target:t="zce"
+target:t="zb8"
 }
 }
 actions{
@@ -22700,7 +22700,7 @@ object_type:t="isMarked"
 object_marking:i=12
 check_objects:t="any"
 object:t="pla"
-target:t="zcd"
+target:t="zb7"
 }
 }
 actions{
@@ -22872,7 +22872,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=12
-target:t="zcg"
+target:t="zca"
 }
 unitSetProperties{
 object:t="pl"
@@ -22998,7 +22998,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh7"
+var:t="vh5"
 }
 wait{
 time:r=1.5
@@ -24256,20 +24256,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=11
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=12
 target:t="pl"
 target_type:t="isMarked"
@@ -24434,7 +24434,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh7"
+var:t="vh5"
 }
 wait{
 time:r=0.3
@@ -25037,7 +25037,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh7"
+var:t="vh5"
 }
 varSetInt{
 value:i=0
@@ -25084,7 +25084,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh7"
+var:t="vh5"
 }
 wait{
 time:r=0.5
@@ -25427,7 +25427,7 @@ var:t="vdx"
 }
 varSetInt{
 value:i=1
-var:t="vh7"
+var:t="vh5"
 }
 varSetInt{
 value:i=0
@@ -25535,7 +25535,7 @@ var:t="vdz"
 }
 varSetInt{
 value:i=1
-var:t="vh7"
+var:t="vh5"
 }
 varSetInt{
 value:i=0
@@ -25622,7 +25622,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh7"
+var:t="vh5"
 }
 wait{
 time:r=0.3
@@ -25718,7 +25718,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=13
-target:t="zcn"
+target:t="zch"
 }
 unitRespawn{
 delay:r=1
@@ -25726,7 +25726,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=14
-target:t="zco"
+target:t="zci"
 }
 wait{
 time:r=1.3
@@ -25774,7 +25774,7 @@ object_type:t="isMarked"
 object_marking:i=13
 check_objects:t="any"
 object:t="pla"
-target:t="zcm"
+target:t="zcg"
 }
 }
 actions{
@@ -25813,7 +25813,7 @@ object_type:t="isMarked"
 object_marking:i=13
 check_objects:t="any"
 object:t="pla"
-target:t="zcl"
+target:t="zcf"
 }
 }
 actions{
@@ -25985,7 +25985,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=13
-target:t="zcn"
+target:t="zch"
 }
 unitSetProperties{
 object:t="pl"
@@ -26111,7 +26111,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh8"
+var:t="vh6"
 }
 wait{
 time:r=1.5
@@ -26155,7 +26155,7 @@ object_type:t="isMarked"
 object_marking:i=14
 check_objects:t="any"
 object:t="pla"
-target:t="zcm"
+target:t="zcg"
 }
 }
 actions{
@@ -26194,7 +26194,7 @@ object_type:t="isMarked"
 object_marking:i=14
 check_objects:t="any"
 object:t="pla"
-target:t="zcl"
+target:t="zcf"
 }
 }
 actions{
@@ -26366,7 +26366,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=14
-target:t="zco"
+target:t="zci"
 }
 unitSetProperties{
 object:t="pl"
@@ -26492,7 +26492,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh8"
+var:t="vh6"
 }
 wait{
 time:r=1.5
@@ -27750,20 +27750,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=13
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=14
 target:t="pl"
 target_type:t="isMarked"
@@ -27938,7 +27938,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh8"
+var:t="vh6"
 }
 wait{
 time:r=0.3
@@ -28561,7 +28561,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh8"
+var:t="vh6"
 }
 varSetInt{
 value:i=0
@@ -28608,7 +28608,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh8"
+var:t="vh6"
 }
 wait{
 time:r=0.5
@@ -28941,7 +28941,7 @@ var:t="vef"
 }
 varSetInt{
 value:i=1
-var:t="vh8"
+var:t="vh6"
 }
 varSetInt{
 value:i=0
@@ -29044,7 +29044,7 @@ var:t="veh"
 }
 varSetInt{
 value:i=1
-var:t="vh8"
+var:t="vh6"
 }
 varSetInt{
 value:i=0
@@ -29136,7 +29136,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh8"
+var:t="vh6"
 }
 wait{
 time:r=0.3
@@ -29232,7 +29232,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=15
-target:t="zcv"
+target:t="zcp"
 }
 unitRespawn{
 delay:r=1
@@ -29240,7 +29240,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=16
-target:t="zcw"
+target:t="zcq"
 }
 wait{
 time:r=1.3
@@ -29288,7 +29288,7 @@ object_type:t="isMarked"
 object_marking:i=15
 check_objects:t="any"
 object:t="pla"
-target:t="zcu"
+target:t="zco"
 }
 }
 actions{
@@ -29327,7 +29327,7 @@ object_type:t="isMarked"
 object_marking:i=15
 check_objects:t="any"
 object:t="pla"
-target:t="zct"
+target:t="zcn"
 }
 }
 actions{
@@ -29499,7 +29499,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=15
-target:t="zcv"
+target:t="zcp"
 }
 unitSetProperties{
 object:t="pl"
@@ -29625,7 +29625,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh9"
+var:t="vh7"
 }
 wait{
 time:r=1.5
@@ -29669,7 +29669,7 @@ object_type:t="isMarked"
 object_marking:i=16
 check_objects:t="any"
 object:t="pla"
-target:t="zcu"
+target:t="zco"
 }
 }
 actions{
@@ -29708,7 +29708,7 @@ object_type:t="isMarked"
 object_marking:i=16
 check_objects:t="any"
 object:t="pla"
-target:t="zct"
+target:t="zcn"
 }
 }
 actions{
@@ -29880,7 +29880,7 @@ offset:p3=0, 0, 0
 object:t="pl"
 object_type:t="isMarked"
 object_marking:i=16
-target:t="zcw"
+target:t="zcq"
 }
 unitSetProperties{
 object:t="pl"
@@ -30006,7 +30006,7 @@ var:t="vag"
 }
 varSetInt{
 value:i=1
-var:t="vh9"
+var:t="vh7"
 }
 wait{
 time:r=1.5
@@ -31264,20 +31264,20 @@ comparasion_func:t="less"
 actions{
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=15
 target:t="pl"
 target_type:t="isMarked"
 }
 playHint{
 hintType:t="standard"
-name:t="@txtw"
+name:t="<color=#FFD24A>Waiting for an opponent</color>"
 action:t="show"
 shouldFadeOut:b=no
-time:r=4
+time:r=10
 target_marking:i=16
 target:t="pl"
 target_type:t="isMarked"
@@ -31462,7 +31462,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh9"
+var:t="vh7"
 }
 wait{
 time:r=0.3
@@ -32105,7 +32105,7 @@ var:t="vab"
 }
 varSetInt{
 value:i=1
-var:t="vh9"
+var:t="vh7"
 }
 varSetInt{
 value:i=0
@@ -32152,7 +32152,7 @@ var:t="van"
 }
 varSetInt{
 value:i=0
-var:t="vh9"
+var:t="vh7"
 }
 wait{
 time:r=0.5
@@ -32475,7 +32475,7 @@ var:t="vex"
 }
 varSetInt{
 value:i=1
-var:t="vh9"
+var:t="vh7"
 }
 varSetInt{
 value:i=0
@@ -32573,7 +32573,7 @@ var:t="vez"
 }
 varSetInt{
 value:i=1
-var:t="vh9"
+var:t="vh7"
 }
 varSetInt{
 value:i=0
@@ -32670,7 +32670,7 @@ time:r=0.8
 }
 varSetInt{
 value:i=0
-var:t="vh9"
+var:t="vh7"
 }
 wait{
 time:r=0.3
@@ -38383,347 +38383,6 @@ is_enabled:b=yes
 props{
 actionsType:t="PERFORM_ONE_BY_ONE"
 conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=1
-comparasion_func:t="notEqual"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za3"
-}
-}
-actions{
-varSetInt{
-value:i=0
-var:t="vh1"
-}
-varSetInt{
-value:i=1
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | SLALOM: weave around 4 balloons, then the gate"
-var:t="txtw"
-}
-}
-}
-ttz{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=1
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za4"
-}
-}
-actions{
-varSetInt{
-value:i=2
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | LOOP: up between the top balloons"
-var:t="txtw"
-}
-}
-}
-tt0{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=2
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za5"
-}
-}
-actions{
-varSetInt{
-value:i=3
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | LOOP: down to the same gate"
-var:t="txtw"
-}
-}
-}
-tt1{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=3
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za4"
-}
-}
-actions{
-varSetInt{
-value:i=4
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | DIVE: low gate ahead"
-var:t="txtw"
-}
-}
-}
-tt2{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=4
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za6"
-}
-}
-actions{
-varSetInt{
-value:i=5
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | CLIMB: high gate ahead"
-var:t="txtw"
-}
-}
-}
-tt3{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=5
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za7"
-}
-}
-actions{
-varSetInt{
-value:i=6
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | TURN BACK: gate on the way home"
-var:t="txtw"
-}
-}
-}
-tt4{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=0.2
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=6
-comparasion_func:t="equal"
-}
-unitWhenInArea{
-math:t="3D"
-object_type:t="isActive"
-object_marking:i=0
-check_objects:t="any"
-object:t="pla"
-target:t="za8"
-}
-}
-actions{
-varSetInt{
-value:i=7
-var:t="vh0"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | <color=#8CFF8C>WELL DONE!</color> Seconds: "
-var:t="txtw"
-}
-varAddString{
-value:t=""
-digits:i=1
-var:t="txtw"
-input_var:t="vh1"
-}
-varSetInt{
-value:i=228
-var:t="vh1"
-}
-}
-}
-tt5{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=1
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh0"
-value:i=0
-comparasion_func:t="more"
-}
-}
-actions{
-varModify{
-operator:t="add"
-value:r=1
-var:t="vh1"
-}
-}
-}
-tt6{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
-enableAfterComplete:b=yes
-}
-events{
-periodicEvent{
-time:r=1
-}
-}
-conditions{
-varCompareInt{
-var_value:t="vh1"
-value:i=240
-comparasion_func:t="more"
-}
-}
-actions{
-varSetInt{
-value:i=0
-var:t="vh0"
-}
-varSetInt{
-value:i=0
-var:t="vh1"
-}
-varSetString{
-value:t="<color=#FFD24A>Waiting for an opponent</color> | Pilotage: fly through the first balloon gate"
-var:t="txtw"
-}
-}
-}
-tt7{
-is_enabled:b=yes
-props{
-actionsType:t="PERFORM_ONE_BY_ONE"
-conditionsType:t="ALL"
 enableAfterComplete:b=no
 }
 events{
@@ -38734,7 +38393,7 @@ actions{
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zbd"
+areaName:t="za7"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38743,27 +38402,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbe"
+areaName:t="za8"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbf"
+areaName:t="za9"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_1.svg"
-areaName:t="zbg"
+areaName:t="zba"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zbl"
+areaName:t="zbf"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38772,27 +38431,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbm"
+areaName:t="zbg"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbn"
+areaName:t="zbh"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_2.svg"
-areaName:t="zbo"
+areaName:t="zbi"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zbt"
+areaName:t="zbn"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38801,27 +38460,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbu"
+areaName:t="zbo"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zbv"
+areaName:t="zbp"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_3.svg"
-areaName:t="zbw"
+areaName:t="zbq"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zb1"
+areaName:t="zbv"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38830,27 +38489,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zb2"
+areaName:t="zbw"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zb3"
+areaName:t="zbx"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_4.svg"
-areaName:t="zb4"
+areaName:t="zby"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zb9"
+areaName:t="zb3"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38859,27 +38518,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zca"
+areaName:t="zb4"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcb"
+areaName:t="zb5"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_5.svg"
-areaName:t="zcc"
+areaName:t="zb6"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zch"
+areaName:t="zcb"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38888,27 +38547,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zci"
+areaName:t="zcc"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcj"
+areaName:t="zcd"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_6.svg"
-areaName:t="zck"
+areaName:t="zce"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zcp"
+areaName:t="zcj"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38917,27 +38576,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcq"
+areaName:t="zck"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcr"
+areaName:t="zcl"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_7.svg"
-areaName:t="zcs"
+areaName:t="zcm"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zcx"
+areaName:t="zcr"
 colorCode:t="White"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38946,27 +38605,27 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcy"
+areaName:t="zcs"
 colorCode:t="Team A"
 scale:r=-1
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zcz"
+areaName:t="zct"
 colorCode:t="Team B"
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#sector_map_icon_8.svg"
-areaName:t="zc0"
+areaName:t="zcu"
 colorCode:t="White"
 scale:r=1.2
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_gradient_circle.svg"
-areaName:t="zc1"
+areaName:t="zcv"
 colorCode:t="Neutral"
 scale:r=9800
 scaleWithMap:b=yes
@@ -38975,20 +38634,20 @@ opacity:i=150
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zc2"
+areaName:t="zcw"
 colorCode:t="Neutral"
 scale:r=0.01
 }
 missionShowMapIcon{
 show:b=yes
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t="zc3"
+areaName:t="zcx"
 colorCode:t="Neutral"
 scale:r=0.01
 }
 }
 }
-tt8{
+ttz{
 is_enabled:b=yes
 props{
 actionsType:t="PERFORM_ONE_BY_ONE"
@@ -39024,14 +38683,14 @@ newGridHorizontalCellCount:i=0
 killArea:b=no
 detectionArea:b=no
 airMapArea:b=no
-area:t="za9"
-area:t="zbh"
-area:t="zbp"
-area:t="zbx"
-area:t="zb5"
-area:t="zcd"
-area:t="zcl"
-area:t="zct"
+area:t="za3"
+area:t="zbb"
+area:t="zbj"
+area:t="zbr"
+area:t="zbz"
+area:t="zb7"
+area:t="zcf"
+area:t="zcn"
 area:t="zac"
 }
 }
@@ -39398,17 +39057,14 @@ vhw:i=0
 vhx:i=0
 vhy:i=0
 vhz:i=0
-vh0:i=0
-vh1:i=0
-txtw:t="<color=#FFD24A>Waiting for an opponent</color> | Pilotage: fly through the first balloon gate"
+vh0:i=1
+vh1:i=1
 vh2:i=1
 vh3:i=1
 vh4:i=1
 vh5:i=1
 vh6:i=1
 vh7:i=1
-vh8:i=1
-vh9:i=1
 txt1:t=""
 txt2:t=""
 txt3:t=""
@@ -40399,7 +40055,7 @@ object_type:t="isActive"
 }
 structures{
 name:t="bl0"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6000, 1450, 1930]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6000, 1400, 1930]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40413,7 +40069,7 @@ way{}
 }
 structures{
 name:t="bl1"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6000, 1450, 2070]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6000, 1400, 2070]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40455,7 +40111,7 @@ way{}
 }
 structures{
 name:t="bl4"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9900, 1650, 1930]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9950, 1600, 1930]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40469,7 +40125,7 @@ way{}
 }
 structures{
 name:t="bl5"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9900, 1650, 2070]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9950, 1600, 2070]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40483,7 +40139,7 @@ way{}
 }
 structures{
 name:t="bl6"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11000, 700, 1930]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11012, 750, 2031]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40497,7 +40153,7 @@ way{}
 }
 structures{
 name:t="bl7"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11000, 700, 2070]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [10988, 750, 2169]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40511,7 +40167,7 @@ way{}
 }
 structures{
 name:t="bl8"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12100, 1000, 1930]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12049, 800, 2451]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40525,7 +40181,7 @@ way{}
 }
 structures{
 name:t="bl9"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12100, 1000, 2070]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11951, 800, 2549]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40539,7 +40195,7 @@ way{}
 }
 structures{
 name:t="bl10"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9300, 900, 3230]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12570, 950, 3400]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40553,7 +40209,7 @@ way{}
 }
 structures{
 name:t="bl11"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9300, 900, 3370]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12430, 950, 3400]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40567,7 +40223,7 @@ way{}
 }
 structures{
 name:t="bl12"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6800, 1400, 2000]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [12049, 1100, 4349]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40581,7 +40237,7 @@ way{}
 }
 structures{
 name:t="bl13"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [7400, 1300, 2000]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11951, 1100, 4251]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40595,7 +40251,7 @@ way{}
 }
 structures{
 name:t="bl14"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1200, 2000]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [11006, 1000, 4820]]
 unit_class:t="barrage_balloon_unit"
 objLayer:i=1
 closed_waypoints:b=no
@@ -40609,8 +40265,246 @@ way{}
 }
 structures{
 name:t="bl15"
-tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8600, 1100, 2000]]
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [10994, 1000, 4680]]
 unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl16"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9900, 750, 4870]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl17"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [9900, 750, 4730]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl18"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8900, 1050, 4870]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl19"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8900, 1050, 4730]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl20"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [7900, 750, 4870]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl21"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [7900, 750, 4730]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl22"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6694, 900, 4820]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl23"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6706, 900, 4680]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl24"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5646, 1100, 4195]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl25"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5754, 1100, 4105]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl26"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5230, 1300, 3144]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl27"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [5370, 1300, 3156]]
+unit_class:t="barrage_balloon_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl28"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [6650, 1350, 2000]]
+unit_class:t="barrage_balloon_b_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl29"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [7200, 1300, 2000]]
+unit_class:t="barrage_balloon_b_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl30"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [7750, 1250, 2000]]
+unit_class:t="barrage_balloon_b_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl31"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8300, 1200, 2000]]
+unit_class:t="barrage_balloon_b_unit"
+objLayer:i=1
+closed_waypoints:b=no
+weapons:t=""
+props{
+army:i=0
+count:i=1
+attack_type:t="fire_at_will"
+}
+way{}
+}
+structures{
+name:t="bl32"
+tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8850, 1150, 2000]]
+unit_class:t="barrage_balloon_b_unit"
 objLayer:i=1
 closed_waypoints:b=no
 weapons:t=""
@@ -40798,450 +40692,414 @@ objLayer:i=3
 props{}
 }
 za3{
-type:t="Sphere"
-tm:m=[[85, 0, 0] [0, 85, 0] [0, 0, 85] [6000, 1450, 2000]]
-objLayer:i=4
-props{}
-}
-za4{
-type:t="Sphere"
-tm:m=[[85, 0, 0] [0, 85, 0] [0, 0, 85] [9800, 950, 2000]]
-objLayer:i=4
-props{}
-}
-za5{
-type:t="Sphere"
-tm:m=[[380, 0, 0] [0, 380, 0] [0, 0, 380] [10000, 1650, 2000]]
-objLayer:i=4
-props{}
-}
-za6{
-type:t="Sphere"
-tm:m=[[85, 0, 0] [0, 85, 0] [0, 0, 85] [11000, 700, 2000]]
-objLayer:i=4
-props{}
-}
-za7{
-type:t="Sphere"
-tm:m=[[85, 0, 0] [0, 85, 0] [0, 0, 85] [12100, 1000, 2000]]
-objLayer:i=4
-props{}
-}
-za8{
-type:t="Sphere"
-tm:m=[[95, 0, 0] [0, 95, 0] [0, 0, 95] [9300, 900, 3300]]
-objLayer:i=4
-props{}
-}
-za9{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-9000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zba{
+za4{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [-9000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zbb{
+za5{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-9000, 1500, 15500]]
 objLayer:i=3
 props{}
 }
-zbc{
+za6{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-9000, 1500, 22500]]
 objLayer:i=3
 props{}
 }
-zbd{
+za7{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbe{
+za8{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 22300]]
 objLayer:i=3
 props{}
 }
-zbf{
+za9{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 15700]]
 objLayer:i=3
 props{}
 }
-zbg{
+zba{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbh{
+zbb{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [8000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zbi{
+zbc{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [8000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zbj{
+zbd{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [8000, 1500, 15500]]
 objLayer:i=3
 props{}
 }
-zbk{
+zbe{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [8000, 1500, 22500]]
 objLayer:i=3
 props{}
 }
-zbl{
+zbf{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbm{
+zbg{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 22300]]
 objLayer:i=3
 props{}
 }
-zbn{
+zbh{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 15700]]
 objLayer:i=3
 props{}
 }
-zbo{
+zbi{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbp{
+zbj{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [25000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zbq{
+zbk{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [25000, 0, 19000]]
 objLayer:i=4
 props{}
 }
-zbr{
+zbl{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [25000, 1500, 15500]]
 objLayer:i=3
 props{}
 }
-zbs{
+zbm{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [25000, 1500, 22500]]
 objLayer:i=3
 props{}
 }
-zbt{
+zbn{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbu{
+zbo{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 22300]]
 objLayer:i=3
 props{}
 }
-zbv{
+zbp{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 15700]]
 objLayer:i=3
 props{}
 }
-zbw{
+zbq{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 19000]]
 objLayer:i=3
 props{}
 }
-zbx{
+zbr{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-9000, 0, 2000]]
 objLayer:i=4
 props{}
 }
-zby{
+zbs{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [-9000, 0, 2000]]
 objLayer:i=4
 props{}
 }
-zbz{
+zbt{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-9000, 1500, -1500]]
 objLayer:i=3
 props{}
 }
-zb0{
+zbu{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-9000, 1500, 5500]]
 objLayer:i=3
 props{}
 }
-zb1{
+zbv{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 2000]]
 objLayer:i=3
 props{}
 }
-zb2{
+zbw{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 5300]]
 objLayer:i=3
 props{}
 }
-zb3{
+zbx{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, -1300]]
 objLayer:i=3
 props{}
 }
-zb4{
+zby{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, 2000]]
 objLayer:i=3
 props{}
 }
-zb5{
+zbz{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [25000, 0, 2000]]
 objLayer:i=4
 props{}
 }
-zb6{
+zb0{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [25000, 0, 2000]]
 objLayer:i=4
 props{}
 }
-zb7{
+zb1{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [25000, 1500, -1500]]
 objLayer:i=3
 props{}
 }
-zb8{
+zb2{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [25000, 1500, 5500]]
 objLayer:i=3
 props{}
 }
-zb9{
+zb3{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 2000]]
 objLayer:i=3
 props{}
 }
-zca{
+zb4{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 5300]]
 objLayer:i=3
 props{}
 }
-zcb{
+zb5{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, -1300]]
 objLayer:i=3
 props{}
 }
-zcc{
+zb6{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, 2000]]
 objLayer:i=3
 props{}
 }
-zcd{
+zb7{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [-9000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zce{
+zb8{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [-9000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zcf{
+zb9{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [-9000, 1500, -18500]]
 objLayer:i=3
 props{}
 }
-zcg{
+zca{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [-9000, 1500, -11500]]
 objLayer:i=3
 props{}
 }
-zch{
+zcb{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zci{
+zcc{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, -11700]]
 objLayer:i=3
 props{}
 }
-zcj{
+zcd{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, -18300]]
 objLayer:i=3
 props{}
 }
-zck{
+zce{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-9000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zcl{
+zcf{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [8000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zcm{
+zcg{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [8000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zcn{
+zch{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [8000, 1500, -18500]]
 objLayer:i=3
 props{}
 }
-zco{
+zci{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [8000, 1500, -11500]]
 objLayer:i=3
 props{}
 }
-zcp{
+zcj{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zcq{
+zck{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, -11700]]
 objLayer:i=3
 props{}
 }
-zcr{
+zcl{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, -18300]]
 objLayer:i=3
 props{}
 }
-zcs{
+zcm{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zct{
+zcn{
 type:t="Cylinder"
 tm:m=[[6500, 0, 0] [0, 8000, 0] [0, 0, 6500] [25000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zcu{
+zco{
 type:t="Cylinder"
 tm:m=[[8400, 0, 0] [0, 8000, 0] [0, 0, 8400] [25000, 0, -15000]]
 objLayer:i=4
 props{}
 }
-zcv{
+zcp{
 type:t="Point"
 tm:m=[[0, 0, 200] [0, 200, 0] [-200, 0, 0] [25000, 1500, -18500]]
 objLayer:i=3
 props{}
 }
-zcw{
+zcq{
 type:t="Point"
 tm:m=[[0, 0, -200] [0, 200, 0] [200, 0, 0] [25000, 1500, -11500]]
 objLayer:i=3
 props{}
 }
-zcx{
+zcr{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zcy{
+zcs{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, -11700]]
 objLayer:i=3
 props{}
 }
-zcz{
+zct{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, -18300]]
 objLayer:i=3
 props{}
 }
-zc0{
+zcu{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [25000, 1500, -15000]]
 objLayer:i=3
 props{}
 }
-zc1{
+zcv{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [8000, 1500, 2000]]
 objLayer:i=3
 props{}
 }
-zc2{
+zcw{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [-12800, 1500, -18800]]
 objLayer:i=3
 props{}
 }
-zc3{
+zcx{
 type:t="Point"
 tm:m=[[1, 0, 0] [0, 1, 0] [0, 0, 1] [28800, 1500, 22800]]
 objLayer:i=3
 props{}
 }
-zc4{
+zcy{
 type:t="Box"
 tm:m=[[70000, 0, 0] [0, 10000, 0] [0, 0, 70000] [8000, 0, 2000]]
 objLayer:i=0
 props{}
 }
-zc5{
+zcz{
 type:t="Point"
 tm:m=[[200, 0, 0] [0, 200, 0] [-0, 0, 200] [13000, 2000, 2000]]
 objLayer:i=3
