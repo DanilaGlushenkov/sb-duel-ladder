@@ -1,38 +1,47 @@
 {
  "bf-109f-4": [
   "germany",
-  "Bf 109 F-4"
+  "Bf 109 F-4",
+  419
  ],
  "bf-109f-1": [
   "germany",
-  "Bf 109 F-1"
+  "Bf 109 F-1",
+  394
  ],
  "bf-109g-6": [
   "germany",
-  "Bf 109 G-6"
+  "Bf 109 G-6",
+  420
  ],
  "la-5fn": [
   "ussr",
-  "La-5FN"
+  "La-5FN",
+  398.9
  ],
  "yak-3": [
   "ussr",
-  "Yak-3"
+  "Yak-3",
+  413
  ],
  "ki_44_2_hei": [
   "japan",
-  "Ki-44-II Hei"
+  "Ki-44-II Hei",
+  420
  ],
  "ki_84_ko": [
   "japan",
-  "Ki-84 Ko"
+  "Ki-84 Ko",
+  420
  ],
  "spitfire_ix": [
   "britain",
-  "Spitfire LF Mk IX"
+  "Spitfire LF Mk IX",
+  416
  ],
  "f4u-1a": [
   "usa",
-  "F4U-1A"
+  "F4U-1A",
+  439.8
  ]
 }

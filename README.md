@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v31).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v32).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane.
 
@@ -47,7 +47,7 @@ Same steps, with the title and URL of the plane:
 | Yak-3 | `SB_Duel_Yak3` | `raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duel_Yak3.blk` |
 
 ## Rules
-- Start 7 km head-on, 1,500 m, 300 km/h. Weapons unlock after 35 seconds.
+- Start 7 km head-on, 1,500 m, with the start speed of the official duels (about 390–440 km/h true airspeed, depends on the plane). Weapons unlock after 35 seconds.
 - A crash before that does not count. After a double kill the same fight starts again.
 - Outside the arena border (6.5 km) you have 15 seconds to come back.
 

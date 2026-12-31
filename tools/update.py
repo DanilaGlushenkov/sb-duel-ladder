@@ -31,14 +31,21 @@ def plane_of(detail):
     p,land,name=good[0]; land=land.replace("country_","")
     if not (re.fullmatch(r"[a-z0-9_\-]+",p) and re.fullmatch(r"[a-z]+",land)): raise ValueError(f"strange plane: {good[0]}")
     return p,land,re.sub(r'[^A-Za-z0-9 .\-/]',"",name).strip()
+def start_speed(p):
+    """start speed of the official duels (true airspeed, km/h): SpawnSpeed of the flight model if it has one, else 420"""
+    try:
+        u="https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/aces.vromfs.bin_u/gamedata/flightmodels/fm/"+p+".blkx"
+        v=float(json.loads(urllib.request.urlopen(u,timeout=60).read()).get("SpawnSpeed") or 420)
+        return round(v,1) if 200<=v<=900 else 420
+    except Exception as e: print("::warning::no start speed for",p,e); return 420
 def add_plane(planes,p,land,name):
     if p in planes: return
-    if title(name) in [title(n) for _,n in planes.values()]: name=re.sub(r"[^A-Za-z0-9]","",p)[:16]   # two planes must not share one file
-    planes[p]=[land,name]
-def mission(p,land,name,t):
+    if title(name) in [title(n) for _,n,_s in planes.values()]: name=re.sub(r"[^A-Za-z0-9]","",p)[:16]   # two planes must not share one file
+    planes[p]=[land,name,start_speed(p)]
+def mission(p,land,name,speed,t):
     s=open(os.path.join(T,"base.blk"),encoding="utf-8").read()
-    for a,b in(("@PLANE@",p),("@COUNTRY@",land),("@NAME@",name),("@TITLE@",t)): s=s.replace(a,b)
-    if re.search("@(PLANE|COUNTRY|NAME|TITLE)@",s) or len(s.encode())>=LIMIT or s.count("{")!=s.count("}"): raise ValueError("bad mission file: "+t)
+    for a,b in(("@PLANE@",p),("@COUNTRY@",land),("@NAME@",name),("@TITLE@",t),("@SPEED@",f"{speed:g}")): s=s.replace(a,b)
+    if re.search("@(PLANE|COUNTRY|NAME|TITLE|SPEED)@",s) or len(s.encode())>=LIMIT or s.count("{")!=s.count("}"): raise ValueError("bad mission file: "+t)
     return s
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--plane",default=""); ap.add_argument("--offline",action="store_true"); a=ap.parse_args()
@@ -56,7 +63,7 @@ def main():
         else: print("::warning::next SB Air 1x1 or its plane is not published yet, plane stays",state["plane"])
         state["next"]=nxt
     os.makedirs(OUT,exist_ok=True)
-    for p,(land,name) in planes.items(): save(os.path.join(OUT,title(name)+".blk"),mission(p,land,name,title(name)))
+    for p,(land,name,v) in planes.items(): save(os.path.join(OUT,title(name)+".blk"),mission(p,land,name,v,title(name)))
     p=state["plane"]; 
     for t in (LIVE,OLD): save(os.path.join(OUT,t+".blk"),mission(p,*planes[p],t))      # OLD = first link, still in use by some players
     save(os.path.join(T,"planes.json"),json.dumps(planes,indent=1,ensure_ascii=False)+"\n"); save(os.path.join(T,"state.json"),json.dumps(state,indent=1)+"\n")
@@ -69,7 +76,7 @@ def main():
     for src,dst,day,none,link in (("README.template.md","README.md",day_en,"not published yet","details"),("README.ru.template.md","README.ru.md",day_ru,"ещё не объявлен","подробнее")):
         R=open(os.path.join(T,src),encoding="utf-8").read()
         rows="\n".join(f"| {day(x['start'])} | {'**'+planes[x['plane']][1]+'**' if x['plane'] else none} | [{link}]({SITE}index.php?action=tournament&id={x['id']}) |" for x in state["next"]) or f"| {none} | | |"
-        table="\n".join(f"| {n} | `{title(n)}` | `{raw}{title(n)}.blk` |" for _,(l,n) in sorted(planes.items(),key=lambda q:q[1][1]))
+        table="\n".join(f"| {n} | `{title(n)}` | `{raw}{title(n)}.blk` |" for _,(l,n,_s) in sorted(planes.items(),key=lambda q:q[1][1]))
         for k,v in(("@NOW@",planes[p][1]),("@TITLE@",LIVE),("@LIVE@",raw+LIVE+".blk"),("@NEXT@",rows),("@PLANES@",table)): R=R.replace(k,v)
         save(os.path.join(ROOT,dst),R)
     print("live plane:",planes[p][1])
