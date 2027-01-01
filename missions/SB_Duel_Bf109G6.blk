@@ -28,7 +28,7 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | Bf 109 G-6 | v50 | Win and climb! | All pilots welcome"
+locName:t="SB DUELS 1v1 | Bf 109 G-6 | v51 | Win and climb! | All pilots welcome"
 locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the Bf 109 G-6, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
@@ -1536,7 +1536,7 @@ object_marking:i=18
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=18
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_0"
 action:t=show
 shouldFadeOut:b=0
@@ -1569,7 +1569,7 @@ object_marking:i=18
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=18
-speed:r=420}}}tch{is_enabled:b=1
+speed:r=426.8}}}tch{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vat
@@ -1788,7 +1788,7 @@ object_marking:i=18
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=18
-speed:r=420}wait{time:r=4}varSetInt{value:i=0
+speed:r=426.8}wait{time:r=4}varSetInt{value:i=0
 var:t=vao}}}tcx{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -1814,16 +1814,16 @@ var:t=ve9}varSetInt{value:i=12
 var:t=vfa}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}}}tcz{is_enabled:b=1
+speed:r=426.8}}}tcz{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vfd
@@ -1962,7 +1962,7 @@ object_marking:i=1
 target:t=za7}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -2003,7 +2003,7 @@ object_marking:i=2
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vbk}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbk}varSetInt{value:i=1
@@ -2111,7 +2111,7 @@ object_marking:i=2
 target:t=za8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -2152,7 +2152,7 @@ object_marking:i=1
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vbl}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbl}varSetInt{value:i=1
@@ -2408,7 +2408,7 @@ object_marking:i=1
 target:t=zae}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt1"
 action:t=show
 shouldFadeOut:b=0
@@ -2446,7 +2446,7 @@ object_marking:i=2
 target:t=zae}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt1"
 action:t=show
 shouldFadeOut:b=0
@@ -2498,7 +2498,7 @@ object_marking:i=1
 target:t=zad}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}}}tdz{is_enabled:b=1
+speed:r=426.8}}}tdz{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -2554,7 +2554,7 @@ object_marking:i=2
 target:t=zae}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}}}td2{is_enabled:b=1
+speed:r=426.8}}}td2{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -2602,7 +2602,7 @@ object_marking:i=2
 target:t=zad}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
-speed:r=420}}}td5{is_enabled:b=1
+speed:r=426.8}}}td5{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vey
@@ -2622,7 +2622,7 @@ object_marking:i=1
 target:t=zad}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
-speed:r=420}}}td6{is_enabled:b=1
+speed:r=426.8}}}td6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vey
@@ -2915,16 +2915,16 @@ var:t=vfp}varSetInt{value:i=12
 var:t=vfq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}}}tej{is_enabled:b=1
+speed:r=426.8}}}tej{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vft
@@ -3063,7 +3063,7 @@ object_marking:i=3
 target:t=zbh}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -3104,7 +3104,7 @@ object_marking:i=4
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vby}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vby}varSetInt{value:i=1
@@ -3212,7 +3212,7 @@ object_marking:i=4
 target:t=zbi}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -3253,7 +3253,7 @@ object_marking:i=3
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vbz}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbz}varSetInt{value:i=1
@@ -3509,7 +3509,7 @@ object_marking:i=3
 target:t=zag}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt2"
 action:t=show
 shouldFadeOut:b=0
@@ -3547,7 +3547,7 @@ object_marking:i=4
 target:t=zag}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt2"
 action:t=show
 shouldFadeOut:b=0
@@ -3599,7 +3599,7 @@ object_marking:i=3
 target:t=zaf}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}}}tfj{is_enabled:b=1
+speed:r=426.8}}}tfj{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -3655,7 +3655,7 @@ object_marking:i=4
 target:t=zag}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}}}tfm{is_enabled:b=1
+speed:r=426.8}}}tfm{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -3703,7 +3703,7 @@ object_marking:i=4
 target:t=zaf}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
-speed:r=420}}}tfp{is_enabled:b=1
+speed:r=426.8}}}tfp{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vfe
@@ -3723,7 +3723,7 @@ object_marking:i=3
 target:t=zaf}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
-speed:r=420}}}tfq{is_enabled:b=1
+speed:r=426.8}}}tfq{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vfe
@@ -4276,16 +4276,16 @@ var:t=vf5}varSetInt{value:i=12
 var:t=vf6}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}}}tgb{is_enabled:b=1
+speed:r=426.8}}}tgb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vf9
@@ -4424,7 +4424,7 @@ object_marking:i=5
 target:t=zbr}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -4465,7 +4465,7 @@ object_marking:i=6
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vcd}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcd}varSetInt{value:i=1
@@ -4573,7 +4573,7 @@ object_marking:i=6
 target:t=zbs}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -4614,7 +4614,7 @@ object_marking:i=5
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vce}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vce}varSetInt{value:i=1
@@ -4870,7 +4870,7 @@ object_marking:i=5
 target:t=zai}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt3"
 action:t=show
 shouldFadeOut:b=0
@@ -4908,7 +4908,7 @@ object_marking:i=6
 target:t=zai}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt3"
 action:t=show
 shouldFadeOut:b=0
@@ -4960,7 +4960,7 @@ object_marking:i=5
 target:t=zah}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}}}thb{is_enabled:b=1
+speed:r=426.8}}}thb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -5016,7 +5016,7 @@ object_marking:i=6
 target:t=zai}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}}}the{is_enabled:b=1
+speed:r=426.8}}}the{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -5064,7 +5064,7 @@ object_marking:i=6
 target:t=zah}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
-speed:r=420}}}thh{is_enabled:b=1
+speed:r=426.8}}}thh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vfu
@@ -5084,7 +5084,7 @@ object_marking:i=5
 target:t=zah}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
-speed:r=420}}}thi{is_enabled:b=1
+speed:r=426.8}}}thi{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vfu
@@ -5591,16 +5591,16 @@ var:t=vgl}varSetInt{value:i=12
 var:t=vgm}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}}}th1{is_enabled:b=1
+speed:r=426.8}}}th1{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vgp
@@ -5739,7 +5739,7 @@ object_marking:i=7
 target:t=zb1}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -5780,7 +5780,7 @@ object_marking:i=8
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vcr}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcr}varSetInt{value:i=1
@@ -5888,7 +5888,7 @@ object_marking:i=8
 target:t=zb2}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -5929,7 +5929,7 @@ object_marking:i=7
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vcs}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcs}varSetInt{value:i=1
@@ -6185,7 +6185,7 @@ object_marking:i=7
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt4"
 action:t=show
 shouldFadeOut:b=0
@@ -6223,7 +6223,7 @@ object_marking:i=8
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt4"
 action:t=show
 shouldFadeOut:b=0
@@ -6275,7 +6275,7 @@ object_marking:i=7
 target:t=zaj}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}}}ti1{is_enabled:b=1
+speed:r=426.8}}}ti1{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -6331,7 +6331,7 @@ object_marking:i=8
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}}}ti4{is_enabled:b=1
+speed:r=426.8}}}ti4{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -6379,7 +6379,7 @@ object_marking:i=8
 target:t=zaj}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
-speed:r=420}}}ti7{is_enabled:b=1
+speed:r=426.8}}}ti7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vga
@@ -6399,7 +6399,7 @@ object_marking:i=7
 target:t=zaj}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
-speed:r=420}}}ti8{is_enabled:b=1
+speed:r=426.8}}}ti8{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vga
@@ -6910,16 +6910,16 @@ var:t=vg1}varSetInt{value:i=12
 var:t=vg2}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}}}tjr{is_enabled:b=1
+speed:r=426.8}}}tjr{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vg5
@@ -7058,7 +7058,7 @@ object_marking:i=9
 target:t=zcb}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -7099,7 +7099,7 @@ object_marking:i=10
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vc5}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc5}varSetInt{value:i=1
@@ -7207,7 +7207,7 @@ object_marking:i=10
 target:t=zcc}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -7248,7 +7248,7 @@ object_marking:i=9
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vc6}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc6}varSetInt{value:i=1
@@ -7504,7 +7504,7 @@ object_marking:i=9
 target:t=zam}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt5"
 action:t=show
 shouldFadeOut:b=0
@@ -7542,7 +7542,7 @@ object_marking:i=10
 target:t=zam}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt5"
 action:t=show
 shouldFadeOut:b=0
@@ -7594,7 +7594,7 @@ object_marking:i=9
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}}}tkr{is_enabled:b=1
+speed:r=426.8}}}tkr{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -7650,7 +7650,7 @@ object_marking:i=10
 target:t=zam}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}}}tku{is_enabled:b=1
+speed:r=426.8}}}tku{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -7698,7 +7698,7 @@ object_marking:i=10
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
-speed:r=420}}}tkx{is_enabled:b=1
+speed:r=426.8}}}tkx{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vgq
@@ -7718,7 +7718,7 @@ object_marking:i=9
 target:t=zal}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
-speed:r=420}}}tky{is_enabled:b=1
+speed:r=426.8}}}tky{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vgq
@@ -8233,16 +8233,16 @@ var:t=vhh}varSetInt{value:i=12
 var:t=vhi}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}}}tlh{is_enabled:b=1
+speed:r=426.8}}}tlh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vhl
@@ -8381,7 +8381,7 @@ object_marking:i=11
 target:t=zcl}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -8422,7 +8422,7 @@ object_marking:i=12
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vdj}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdj}varSetInt{value:i=1
@@ -8530,7 +8530,7 @@ object_marking:i=12
 target:t=zcm}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -8571,7 +8571,7 @@ object_marking:i=11
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vdk}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdk}varSetInt{value:i=1
@@ -8827,7 +8827,7 @@ object_marking:i=11
 target:t=zao}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt6"
 action:t=show
 shouldFadeOut:b=0
@@ -8865,7 +8865,7 @@ object_marking:i=12
 target:t=zao}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt6"
 action:t=show
 shouldFadeOut:b=0
@@ -8917,7 +8917,7 @@ object_marking:i=11
 target:t=zan}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}}}tmh{is_enabled:b=1
+speed:r=426.8}}}tmh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -8973,7 +8973,7 @@ object_marking:i=12
 target:t=zao}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}}}tmk{is_enabled:b=1
+speed:r=426.8}}}tmk{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -9021,7 +9021,7 @@ object_marking:i=12
 target:t=zan}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
-speed:r=420}}}tmn{is_enabled:b=1
+speed:r=426.8}}}tmn{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vg6
@@ -9041,7 +9041,7 @@ object_marking:i=11
 target:t=zan}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
-speed:r=420}}}tmo{is_enabled:b=1
+speed:r=426.8}}}tmo{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vg6
@@ -9560,16 +9560,16 @@ var:t=vhx}varSetInt{value:i=12
 var:t=vhy}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}}}tm7{is_enabled:b=1
+speed:r=426.8}}}tm7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vh1
@@ -9708,7 +9708,7 @@ object_marking:i=13
 target:t=zcv}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -9749,7 +9749,7 @@ object_marking:i=14
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vdx}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdx}varSetInt{value:i=1
@@ -9857,7 +9857,7 @@ object_marking:i=14
 target:t=zcw}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -9898,7 +9898,7 @@ object_marking:i=13
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vdy}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdy}varSetInt{value:i=1
@@ -10154,7 +10154,7 @@ object_marking:i=13
 target:t=zaq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt7"
 action:t=show
 shouldFadeOut:b=0
@@ -10192,7 +10192,7 @@ object_marking:i=14
 target:t=zaq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt7"
 action:t=show
 shouldFadeOut:b=0
@@ -10244,7 +10244,7 @@ object_marking:i=13
 target:t=zap}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}}}tn7{is_enabled:b=1
+speed:r=426.8}}}tn7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -10300,7 +10300,7 @@ object_marking:i=14
 target:t=zaq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}}}toa{is_enabled:b=1
+speed:r=426.8}}}toa{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -10348,7 +10348,7 @@ object_marking:i=14
 target:t=zap}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
-speed:r=420}}}tod{is_enabled:b=1
+speed:r=426.8}}}tod{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vhm
@@ -10368,7 +10368,7 @@ object_marking:i=13
 target:t=zap}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
-speed:r=420}}}toe{is_enabled:b=1
+speed:r=426.8}}}toe{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vhm
@@ -10891,16 +10891,16 @@ var:t=vid}varSetInt{value:i=12
 var:t=vie}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}wait{time:r=1.5}unitSetProperties{object:t=pl
+speed:r=426.8}wait{time:r=1.5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}unitSetProperties{object:t=pl
+speed:r=426.8}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}}}tox{is_enabled:b=1
+speed:r=426.8}}}tox{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.1}}conditions{varCompareInt{var_value:t=vih
@@ -11039,7 +11039,7 @@ object_marking:i=15
 target:t=zc5}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -11080,7 +11080,7 @@ object_marking:i=16
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=veb}wait{time:r=2.6}varSetInt{value:i=0
 var:t=veb}varSetInt{value:i=1
@@ -11188,7 +11188,7 @@ object_marking:i=16
 target:t=zc6}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}playHint{hintType:t=standard
+speed:r=426.8}playHint{hintType:t=standard
 name:t="@txt_3"
 action:t=show
 shouldFadeOut:b=0
@@ -11229,7 +11229,7 @@ object_marking:i=15
 target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}wait{time:r=1.7}varSetInt{value:i=1
+speed:r=426.8}wait{time:r=1.7}varSetInt{value:i=1
 var:t=var}varSetInt{value:i=1
 var:t=vec}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vec}varSetInt{value:i=1
@@ -11485,7 +11485,7 @@ object_marking:i=15
 target:t=zas}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt8"
 action:t=show
 shouldFadeOut:b=0
@@ -11523,7 +11523,7 @@ object_marking:i=16
 target:t=zas}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}wait{time:r=1.7}playHint{hintType:t=standard
+speed:r=426.8}wait{time:r=1.7}playHint{hintType:t=standard
 name:t="@txt8"
 action:t=show
 shouldFadeOut:b=0
@@ -11575,7 +11575,7 @@ object_marking:i=15
 target:t=zar}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}}}tpx{is_enabled:b=1
+speed:r=426.8}}}tpx{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -11631,7 +11631,7 @@ object_marking:i=16
 target:t=zas}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}}}tp0{is_enabled:b=1
+speed:r=426.8}}}tp0{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vap
@@ -11679,7 +11679,7 @@ object_marking:i=16
 target:t=zar}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
-speed:r=420}}}tp3{is_enabled:b=1
+speed:r=426.8}}}tp3{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vh2
@@ -11699,7 +11699,7 @@ object_marking:i=15
 target:t=zar}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
-speed:r=420}}}tp4{is_enabled:b=1
+speed:r=426.8}}}tp4{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=2}}conditions{varCompareInt{var_value:t=vh2

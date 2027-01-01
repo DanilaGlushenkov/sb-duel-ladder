@@ -28,7 +28,7 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | Bf 109 F-1 | v50 | Win and climb! | All pilots welcome"
+locName:t="SB DUELS 1v1 | Bf 109 F-1 | v51 | Win and climb! | All pilots welcome"
 locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the Bf 109 F-1, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
