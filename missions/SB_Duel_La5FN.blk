@@ -28,7 +28,7 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | La-5FN | v48 | Win and climb! | All pilots welcome"
+locName:t="SB DUELS 1v1 | La-5FN | v49 | Win and climb! | All pilots welcome"
 locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the La-5FN, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who flies 500 m out of the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
@@ -2254,9 +2254,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=ve0
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=ve1
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=ve2
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vey}varSetInt{value:i=0
 var:t=ve5}playHint{hintType:t=standard
@@ -3355,9 +3355,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vfg
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfh
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vfi
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vfe}varSetInt{value:i=0
 var:t=vfl}playHint{hintType:t=standard
@@ -4716,9 +4716,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vfw
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfx
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vfy
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vfu}varSetInt{value:i=0
 var:t=vf1}playHint{hintType:t=standard
@@ -6031,9 +6031,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vgc
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgd
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vge
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vga}varSetInt{value:i=0
 var:t=vgh}playHint{hintType:t=standard
@@ -7350,9 +7350,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vgs
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgt
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vgu
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vgq}varSetInt{value:i=0
 var:t=vgx}playHint{hintType:t=standard
@@ -8673,9 +8673,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vg8
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vg9
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vha
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vg6}varSetInt{value:i=0
 var:t=vhd}playHint{hintType:t=standard
@@ -10000,9 +10000,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vho
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vhp
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vhq
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vhm}varSetInt{value:i=0
 var:t=vht}playHint{hintType:t=standard
@@ -11331,9 +11331,9 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vh4
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vh5
-value:i=0
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vh6
-value:i=0
+value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=3
 var:t=vh2}varSetInt{value:i=0
 var:t=vh9}playHint{hintType:t=standard
