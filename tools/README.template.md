@@ -42,6 +42,8 @@ Same steps, with the title and URL of the plane:
 - Start 7 km head-on, 1,500 m, with the start speed of the official duels (about 390–440 km/h true airspeed, depends on the plane). Weapons unlock after 35 seconds.
 - A crash before that does not count. After a double kill the same fight starts again.
 - Whoever crosses the arena border first (6.5 km from the centre) loses at once.
+- The winner in arena 1 changes sides after every win, so the sun does not always help the same pilot.
+- While you wait, you can fly the aerobatic course: balloon gates, slalom, circle and loop. Be careful: two crashes in one wait are a pause.
 - Need a break? Crash twice in the waiting area: that is a pause, and nobody waits for you. Press To Battle to come back; you start at the bottom of the ladder.
 
 Fan project, not connected with Gaijin.
