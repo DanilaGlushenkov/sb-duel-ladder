@@ -15233,7 +15233,7 @@ object_type:t=isMarked
 object_marking:i=17}varSetInt{value:i=-1
 var:t=vi6
 input_var:t="@txtnick"}playHint{hintType:t=bottom
-name:t="1 You <color=#00000000>"
+name:t="1 <x"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15242,7 +15242,34 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="2 You"
+name:t="2 <Link=a"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=17
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="3 <color=#FFFFD24A"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=17
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="4 <b"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=17
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="5 <color=#FFFFD24A "
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15265,7 +15292,7 @@ object_type:t=isMarked
 object_marking:i=18}varSetInt{value:i=-1
 var:t=vi6
 input_var:t="@txtnick"}playHint{hintType:t=bottom
-name:t="1 You <color=#00000000>"
+name:t="1 <x"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15274,7 +15301,34 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="2 You"
+name:t="2 <Link=a"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=18
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="3 <color=#FFFFD24A"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=18
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="4 <b"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=18
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="5 <color=#FFFFD24A "
 action:t=show
 shouldFadeOut:b=0
 time:r=6
