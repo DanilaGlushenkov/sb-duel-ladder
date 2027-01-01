@@ -28,8 +28,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | Yak-3 | v49 | Win and climb! | All pilots welcome"
-locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the Yak-3, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who flies 500 m out of the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
+locName:t="SB DUELS 1v1 | Yak-3 | v50 | Win and climb! | All pilots welcome"
+locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the Yak-3, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
@@ -14879,7 +14879,7 @@ props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=0}events{initMission{}}conditions{}actions{varSetString{value:t="<color=#FFD24A>Waiting for an opponent</color>"
 var:t=txt_0}varSetString{value:t="<color=#FFD24A>CRASH WHILE WAITING</color> - one more crash = PAUSE"
-var:t=txt_1}varSetString{value:t="<color=#FF7A66>ARENA BORDER</color> - turn back! 500 m outside = you lose"
+var:t=txt_1}varSetString{value:t="<color=#FF7A66>ARENA BORDER</color> - turn back! Outside = you lose"
 var:t=txt_2}varSetString{value:t="<color=#FFD24A>OPPONENT CRASHED</color> - starting again"
 var:t=txt_3}varSetString{value:t="<color=#FFD24A>OPPONENT HAS LEFT</color> - back to the waiting area"
 var:t=txt_4}varSetString{value:t="<color=#FFD24A>CRASH BEFORE THE FIGHT</color> - starting again"
@@ -14913,7 +14913,7 @@ type:t=abstractMissionObjective
 props{isPrimary:b=0
 timeLimit:i=91600
 blink:b=0
-alwaysShow:b=0}onSuccess{}onFailed{}}"Who flies 500 m out of the arena first, loses."{is_enabled:b=1
+alwaysShow:b=0}onSuccess{}onFailed{}}"Who leaves the arena first, loses."{is_enabled:b=1
 comments:t=""
 type:t=abstractMissionObjective
 props{isPrimary:b=0
@@ -15245,7 +15245,7 @@ txt7:t=""
 txt8:t=""
 txt_0:t="<color=#FFD24A>Waiting for an opponent</color>"
 txt_1:t="<color=#FFD24A>CRASH WHILE WAITING</color> - one more crash = PAUSE"
-txt_2:t="<color=#FF7A66>ARENA BORDER</color> - turn back! 500 m outside = you lose"
+txt_2:t="<color=#FF7A66>ARENA BORDER</color> - turn back! Outside = you lose"
 txt_3:t="<color=#FFD24A>OPPONENT CRASHED</color> - starting again"
 txt_4:t="<color=#FFD24A>OPPONENT HAS LEFT</color> - back to the waiting area"
 txt_5:t="<color=#FFD24A>CRASH BEFORE THE FIGHT</color> - starting again"
@@ -15950,9 +15950,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][-25500,0,-8250]]
 props{}}za4{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][-25500,0,-8250]]
 props{}}za5{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][-25500,0,-8250]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][-25500,0,-8250]]
 props{}}za6{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][-25500,0,-8250]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][-25500,0,-8250]]
 props{}}za7{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][-25500,1500,-11750]]
 props{}}za8{type:t=Point
@@ -15970,9 +15970,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][12000,0,-25250]]
 props{}}zbe{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][12000,0,-25250]]
 props{}}zbf{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][12000,0,-25250]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][12000,0,-25250]]
 props{}}zbg{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][12000,0,-25250]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][12000,0,-25250]]
 props{}}zbh{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][12000,1500,-28750]]
 props{}}zbi{type:t=Point
@@ -15990,9 +15990,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][23500,0,-2750]]
 props{}}zbo{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][23500,0,-2750]]
 props{}}zbp{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][23500,0,-2750]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][23500,0,-2750]]
 props{}}zbq{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][23500,0,-2750]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][23500,0,-2750]]
 props{}}zbr{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][23500,1500,-6250]]
 props{}}zbs{type:t=Point
@@ -16010,9 +16010,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][-8250,0,21250]]
 props{}}zby{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][-8250,0,21250]]
 props{}}zbz{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][-8250,0,21250]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][-8250,0,21250]]
 props{}}zb0{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][-8250,0,21250]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][-8250,0,21250]]
 props{}}zb1{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][-8250,1500,17750]]
 props{}}zb2{type:t=Point
@@ -16030,9 +16030,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][-9000,0,7250]]
 props{}}zb8{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][-9000,0,7250]]
 props{}}zb9{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][-9000,0,7250]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][-9000,0,7250]]
 props{}}zca{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][-9000,0,7250]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][-9000,0,7250]]
 props{}}zcb{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][-9000,1500,3750]]
 props{}}zcc{type:t=Point
@@ -16050,9 +16050,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][11500,0,19000]]
 props{}}zci{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][11500,0,19000]]
 props{}}zcj{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][11500,0,19000]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][11500,0,19000]]
 props{}}zck{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][11500,0,19000]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][11500,0,19000]]
 props{}}zcl{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][11500,1500,15500]]
 props{}}zcm{type:t=Point
@@ -16070,9 +16070,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][-500,0,-15250]]
 props{}}zcs{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][-500,0,-15250]]
 props{}}zct{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][-500,0,-15250]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][-500,0,-15250]]
 props{}}zcu{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][-500,0,-15250]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][-500,0,-15250]]
 props{}}zcv{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][-500,1500,-18750]]
 props{}}zcw{type:t=Point
@@ -16090,9 +16090,9 @@ tm:m=[[6500,0,0][0,8000,0][0,0,6500][-16500,0,-26000]]
 props{}}zc2{type:t=Cylinder
 tm:m=[[10400,0,0][0,8000,0][0,0,10400][-16500,0,-26000]]
 props{}}zc3{type:t=Cylinder
-tm:m=[[6000,0,0][0,8000,0][0,0,6000][-16500,0,-26000]]
+tm:m=[[5900,0,0][0,8000,0][0,0,5900][-16500,0,-26000]]
 props{}}zc4{type:t=Cylinder
-tm:m=[[7000,0,0][0,8000,0][0,0,7000][-16500,0,-26000]]
+tm:m=[[6510,0,0][0,8000,0][0,0,6510][-16500,0,-26000]]
 props{}}zc5{type:t=Point
 tm:m=[[0,0,200][0,200,0][-200,0,0][-16500,1500,-29500]]
 props{}}zc6{type:t=Point
