@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v43).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v45).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. Win and go up, lose and go down. Everybody flies the same plane, and you can take it from any nation that has it.
 
@@ -43,7 +43,7 @@ Same steps, with the title and URL of the plane:
 - A crash before that does not count. After a double kill the same fight starts again.
 - Whoever crosses the arena border first (6.5 km from the centre) loses at once.
 - The winner in arena 1 changes sides after every win, so the sun does not always help the same pilot.
-- While you wait, you can fly the aerobatic course: balloon gates, slalom, circle and loop. Be careful: two crashes in one wait are a pause.
+- While you wait, you can fly the aerobatic course: balloon gates, slalom, circle, loop, bank modulation and knife-edge pass. Be careful: two crashes in one wait are a pause.
 - Need a break? Crash twice in the waiting area: that is a pause, and nobody waits for you. Press To Battle to come back; you start at the bottom of the ladder.
 
 Fan project, not connected with Gaijin.

@@ -28,8 +28,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | La-5FN | v43 | Win and climb! | All pilots welcome"
-locDesc:t="Welcome! Join any time and press To Battle. Everyone fights for himself. You get your own 1v1 fight in the La-5FN, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. From 2 to 16 pilots."
+locName:t="SB DUELS 1v1 | La-5FN | v45 | Win and climb! | All pilots welcome"
+locDesc:t="Welcome! Join any time and press To Battle. Everyone fights alone. You get your own 1v1 fight in the La-5FN, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
@@ -268,10 +268,10 @@ icon{
 icontype:t="fighter"
 side:t="neutral"
 target:t="zac"
-lookAt:t="zc7"
+lookAt:t="zdg"
 }
 battleArea{
-target:t="zc6"
+target:t="zdf"
 }
 }
 }
@@ -1700,14 +1700,14 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=var
 value:i=3
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=12
 target_marking:i=17
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=12
@@ -1905,11 +1905,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=ve4
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vey
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vez
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=ve0}varSetInt{value:i=5
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt1}varSetInt{value:i=5
 var:t=vev}}}tc6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -1918,7 +1919,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vey
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=ve0}varSetInt{value:i=4
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt1}varSetInt{value:i=4
 var:t=vev}}}tc7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -2052,11 +2054,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=ve5
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vez
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vey
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=ve0}varSetInt{value:i=5
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt1}varSetInt{value:i=5
 var:t=vev}}}tde{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -2065,7 +2068,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vez
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=ve0}varSetInt{value:i=4
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt1}varSetInt{value:i=4
 var:t=vev}}}tdf{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -2346,7 +2350,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vey
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=ve0}}}tdu{is_enabled:b=1
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt1}}}tdu{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vev
@@ -2358,7 +2363,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vez
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=ve0}}}tdv{is_enabled:b=1
+var:t=ve0}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt1}}}tdv{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vev
@@ -2369,7 +2375,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vez
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vev}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>YOU WIN!</color> You stay in Arena 1"
+name:t="<color=#8CFF8C>YOU WIN!</color> You stay in ARENA 1 (TOP)"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2384,7 +2390,7 @@ target:t=zae}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=1
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt1"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -2407,7 +2413,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vey
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vev}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>YOU WIN!</color> You stay in Arena 1"
+name:t="<color=#8CFF8C>YOU WIN!</color> You stay in ARENA 1 (TOP)"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2422,7 +2428,7 @@ target:t=zae}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=2
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt1"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -2611,14 +2617,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=1
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2636,14 +2642,14 @@ value:i=4
 comparasion_func:t=equal}varCompareInt{var_value:t=ve0
 value:i=1
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 2"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 2"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=2
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the loser of arena 2"
+name:t="<color=#FFD24A>Waiting</color> for the loser of ARENA 2"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2661,14 +2667,14 @@ value:i=4
 comparasion_func:t=equal}varCompareInt{var_value:t=ve0
 value:i=2
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 2"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 2"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=1
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the loser of arena 2"
+name:t="<color=#FFD24A>Waiting</color> for the loser of ARENA 2"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2720,7 +2726,8 @@ var:t=vbl}varSetInt{value:i=0
 var:t=vbm}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=0
 var:t=vao}}}teb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -2830,7 +2837,8 @@ var:t=vbt}varSetInt{value:i=1
 var:t=vbu}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbt}varSetInt{value:i=0
 var:t=vbu}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=3
 var:t=vap}}}teh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -2866,7 +2874,8 @@ var:t=vbv}varSetInt{value:i=1
 var:t=vbw}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbv}varSetInt{value:i=0
 var:t=vbw}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=0
 var:t=vao}}}tei{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -2997,11 +3006,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vfk
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfe
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vff
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vfg}varSetInt{value:i=5
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt2}varSetInt{value:i=5
 var:t=vfb}}}teq{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -3010,7 +3020,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vfe
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vfg}varSetInt{value:i=4
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt2}varSetInt{value:i=4
 var:t=vfb}}}ter{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -3144,11 +3155,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vfl
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vff
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vfe
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vfg}varSetInt{value:i=5
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt2}varSetInt{value:i=5
 var:t=vfb}}}tey{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -3157,7 +3169,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vff
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vfg}varSetInt{value:i=4
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt2}varSetInt{value:i=4
 var:t=vfb}}}tez{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -3438,7 +3451,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfe
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vfg}}}tfe{is_enabled:b=1
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt2}}}tfe{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vfb
@@ -3450,7 +3464,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vff
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vfg}}}tff{is_enabled:b=1
+var:t=vfg}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt2}}}tff{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vfb
@@ -3461,7 +3476,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vff
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vfb}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -3476,7 +3491,7 @@ target:t=zag}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=3
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt2"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -3499,7 +3514,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vfe
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vfb}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -3514,7 +3529,7 @@ target:t=zag}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=4
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt2"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -3703,14 +3718,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=3
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -3728,14 +3743,14 @@ value:i=4
 comparasion_func:t=equal}varCompareInt{var_value:t=vfg
 value:i=1
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=4
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the loser of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the loser of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -3753,14 +3768,14 @@ value:i=4
 comparasion_func:t=equal}varCompareInt{var_value:t=vfg
 value:i=2
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the WINNER of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the WINNER of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=3
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#FFD24A>Waiting</color> for the loser of arena 1"
+name:t="<color=#FFD24A>Waiting</color> for the loser of ARENA 1"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -3795,14 +3810,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vfb}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -3816,7 +3831,8 @@ var:t=vbz}varSetInt{value:i=0
 var:t=vb0}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=0
 var:t=vao}}}tfv{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -3983,7 +3999,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=2
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -4005,7 +4021,8 @@ var:t=vb5}varSetInt{value:i=1
 var:t=vb6}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vb5}varSetInt{value:i=0
 var:t=vb6}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=3
 var:t=vap}}}tf5{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -4032,14 +4049,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -4055,7 +4072,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -4072,14 +4090,14 @@ value:i=2
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -4091,7 +4109,8 @@ var:t=vb7}varSetInt{value:i=1
 var:t=vca}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vb7}varSetInt{value:i=0
 var:t=vca}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -4197,14 +4216,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vfb}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -4216,7 +4235,8 @@ var:t=vcb}varSetInt{value:i=1
 var:t=vca}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcb}varSetInt{value:i=0
 var:t=vca}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=0
 var:t=vao}}}tga{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -4347,11 +4367,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vf0
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfu
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vfv
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vfw}varSetInt{value:i=5
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt3}varSetInt{value:i=5
 var:t=vfr}}}tgi{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -4360,7 +4381,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vfu
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vfw}varSetInt{value:i=4
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt3}varSetInt{value:i=4
 var:t=vfr}}}tgj{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -4494,11 +4516,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vf1
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfv
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vfu
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vfw}varSetInt{value:i=5
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt3}varSetInt{value:i=5
 var:t=vfr}}}tgq{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -4507,7 +4530,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vfv
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vfw}varSetInt{value:i=4
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt3}varSetInt{value:i=4
 var:t=vfr}}}tgr{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -4788,7 +4812,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfu
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vfw}}}tg6{is_enabled:b=1
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt3}}}tg6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vfr
@@ -4800,7 +4825,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vfv
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vfw}}}tg7{is_enabled:b=1
+var:t=vfw}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt3}}}tg7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vfr
@@ -4811,7 +4837,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vfv
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vfr}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -4826,7 +4852,7 @@ target:t=zai}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=5
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt3"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -4849,7 +4875,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vfu
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vfr}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -4864,7 +4890,7 @@ target:t=zai}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=6
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt3"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -5053,14 +5079,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=5
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -5099,14 +5125,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vfr}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5120,7 +5146,8 @@ var:t=vce}varSetInt{value:i=0
 var:t=vcf}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=0
 var:t=vao}}}thl{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -5291,7 +5318,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=3
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5313,7 +5340,8 @@ var:t=vck}varSetInt{value:i=1
 var:t=vcl}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vck}varSetInt{value:i=0
 var:t=vcl}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=3
 var:t=vap}}}thv{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -5338,14 +5366,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5361,7 +5389,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -5378,14 +5407,14 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5397,7 +5426,8 @@ var:t=vcm}varSetInt{value:i=1
 var:t=vco}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcm}varSetInt{value:i=0
 var:t=vco}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -5501,14 +5531,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vfr}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5520,7 +5550,8 @@ var:t=vcp}varSetInt{value:i=1
 var:t=vco}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcp}varSetInt{value:i=0
 var:t=vco}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=0
 var:t=vao}}}th0{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -5651,11 +5682,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgg
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vga
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vgb
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vgc}varSetInt{value:i=5
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt4}varSetInt{value:i=5
 var:t=vf7}}}th8{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -5664,7 +5696,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vga
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vgc}varSetInt{value:i=4
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt4}varSetInt{value:i=4
 var:t=vf7}}}th9{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -5798,11 +5831,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgh
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgb
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vga
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vgc}varSetInt{value:i=5
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt4}varSetInt{value:i=5
 var:t=vf7}}}tig{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -5811,7 +5845,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgb
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vgc}varSetInt{value:i=4
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt4}varSetInt{value:i=4
 var:t=vf7}}}tih{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -6092,7 +6127,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vga
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vgc}}}tiw{is_enabled:b=1
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt4}}}tiw{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vf7
@@ -6104,7 +6140,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgb
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vgc}}}tix{is_enabled:b=1
+var:t=vgc}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt4}}}tix{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vf7
@@ -6115,7 +6152,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vgb
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vf7}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -6130,7 +6167,7 @@ target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=7
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt4"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -6153,7 +6190,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vga
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vf7}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -6168,7 +6205,7 @@ target:t=zak}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=8
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt4"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -6357,14 +6394,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=7
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -6407,14 +6444,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vf7}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6428,7 +6465,8 @@ var:t=vcs}varSetInt{value:i=0
 var:t=vct}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=0
 var:t=vao}}}tjb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -6603,7 +6641,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=4
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6625,7 +6663,8 @@ var:t=vcy}varSetInt{value:i=1
 var:t=vcz}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcy}varSetInt{value:i=0
 var:t=vcz}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=3
 var:t=vap}}}tjl{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -6648,14 +6687,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6671,7 +6710,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -6688,14 +6728,14 @@ value:i=4
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6707,7 +6747,8 @@ var:t=vc0}varSetInt{value:i=1
 var:t=vc2}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc0}varSetInt{value:i=0
 var:t=vc2}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -6809,14 +6850,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vf7}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6828,7 +6869,8 @@ var:t=vc3}varSetInt{value:i=1
 var:t=vc2}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc3}varSetInt{value:i=0
 var:t=vc2}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=0
 var:t=vao}}}tjq{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -6959,11 +7001,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgw
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgq
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vgr
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vgs}varSetInt{value:i=5
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt5}varSetInt{value:i=5
 var:t=vgn}}}tjy{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -6972,7 +7015,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgq
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vgs}varSetInt{value:i=4
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt5}varSetInt{value:i=4
 var:t=vgn}}}tjz{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -7106,11 +7150,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgx
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgr
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vgq
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vgs}varSetInt{value:i=5
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt5}varSetInt{value:i=5
 var:t=vgn}}}tj6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -7119,7 +7164,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vgr
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vgs}varSetInt{value:i=4
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt5}varSetInt{value:i=4
 var:t=vgn}}}tj7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -7400,7 +7446,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgq
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vgs}}}tkm{is_enabled:b=1
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt5}}}tkm{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vgn
@@ -7412,7 +7459,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vgr
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vgs}}}tkn{is_enabled:b=1
+var:t=vgs}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt5}}}tkn{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vgn
@@ -7423,7 +7471,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vgr
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vgn}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -7438,7 +7486,7 @@ target:t=zam}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=9
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt5"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -7461,7 +7509,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vgq
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vgn}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -7476,7 +7524,7 @@ target:t=zam}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=10
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt5"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -7665,14 +7713,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=9
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -7719,14 +7767,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vgn}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -7740,7 +7788,8 @@ var:t=vc6}varSetInt{value:i=0
 var:t=vc7}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=0
 var:t=vao}}}tk1{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -7919,7 +7968,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=5
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -7941,7 +7990,8 @@ var:t=vdc}varSetInt{value:i=1
 var:t=vdd}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdc}varSetInt{value:i=0
 var:t=vdd}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=3
 var:t=vap}}}tlb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -7962,14 +8012,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -7985,7 +8035,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -8002,14 +8053,14 @@ value:i=5
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -8021,7 +8072,8 @@ var:t=vde}varSetInt{value:i=1
 var:t=vdg}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vde}varSetInt{value:i=0
 var:t=vdg}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -8121,14 +8173,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vgn}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -8140,7 +8192,8 @@ var:t=vdh}varSetInt{value:i=1
 var:t=vdg}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdh}varSetInt{value:i=0
 var:t=vdg}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=0
 var:t=vao}}}tlg{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -8271,11 +8324,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vhc
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vg6
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vg7
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vg8}varSetInt{value:i=5
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt6}varSetInt{value:i=5
 var:t=vg3}}}tlo{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -8284,7 +8338,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vg6
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vg8}varSetInt{value:i=4
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt6}varSetInt{value:i=4
 var:t=vg3}}}tlp{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -8418,11 +8473,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vhd
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vg7
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vg6
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vg8}varSetInt{value:i=5
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt6}varSetInt{value:i=5
 var:t=vg3}}}tlw{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -8431,7 +8487,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vg7
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vg8}varSetInt{value:i=4
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt6}varSetInt{value:i=4
 var:t=vg3}}}tlx{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -8712,7 +8769,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vg6
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vg8}}}tmc{is_enabled:b=1
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt6}}}tmc{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vg3
@@ -8724,7 +8782,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vg7
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vg8}}}tmd{is_enabled:b=1
+var:t=vg8}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt6}}}tmd{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vg3
@@ -8735,7 +8794,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vg7
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vg3}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -8750,7 +8809,7 @@ target:t=zao}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=11
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt6"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -8773,7 +8832,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vg6
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vg3}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -8788,7 +8847,7 @@ target:t=zao}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=12
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt6"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -8977,14 +9036,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=11
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -9035,14 +9094,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vg3}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9056,7 +9115,8 @@ var:t=vdk}varSetInt{value:i=0
 var:t=vdl}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=0
 var:t=vao}}}tmr{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -9239,7 +9299,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=6
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9261,7 +9321,8 @@ var:t=vdq}varSetInt{value:i=1
 var:t=vdr}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdq}varSetInt{value:i=0
 var:t=vdr}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=3
 var:t=vap}}}tm1{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -9280,14 +9341,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9303,7 +9364,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -9320,14 +9382,14 @@ value:i=6
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9339,7 +9401,8 @@ var:t=vds}varSetInt{value:i=1
 var:t=vdu}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vds}varSetInt{value:i=0
 var:t=vdu}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -9437,14 +9500,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vg3}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9456,7 +9519,8 @@ var:t=vdv}varSetInt{value:i=1
 var:t=vdu}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdv}varSetInt{value:i=0
 var:t=vdu}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=0
 var:t=vao}}}tm6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -9587,11 +9651,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vhs
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vhm
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vhn
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vho}varSetInt{value:i=5
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt7}varSetInt{value:i=5
 var:t=vhj}}}tne{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -9600,7 +9665,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vhm
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vho}varSetInt{value:i=4
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt7}varSetInt{value:i=4
 var:t=vhj}}}tnf{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -9734,11 +9800,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vht
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vhn
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vhm
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vho}varSetInt{value:i=5
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt7}varSetInt{value:i=5
 var:t=vhj}}}tnm{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -9747,7 +9814,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vhn
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vho}varSetInt{value:i=4
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt7}varSetInt{value:i=4
 var:t=vhj}}}tnn{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -10028,7 +10096,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vhm
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vho}}}tn2{is_enabled:b=1
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt7}}}tn2{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vhj
@@ -10040,7 +10109,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vhn
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vho}}}tn3{is_enabled:b=1
+var:t=vho}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt7}}}tn3{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vhj
@@ -10051,7 +10121,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhn
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vhj}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -10066,7 +10136,7 @@ target:t=zaq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=13
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt7"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -10089,7 +10159,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vhm
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vhj}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -10104,7 +10174,7 @@ target:t=zaq}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=14
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt7"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -10293,14 +10363,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=13
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -10355,14 +10425,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=1
 var:t=vao}varSetInt{value:i=8
 var:t=vhj}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10376,7 +10446,8 @@ var:t=vdy}varSetInt{value:i=0
 var:t=vdz}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=0
 var:t=vao}}}toh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -10563,7 +10634,7 @@ value:i=5
 comparasion_func:t=more}varCompareInt{var_value:t=vau
 value:i=7
 comparasion_func:t=equal}}actions{playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10585,7 +10656,8 @@ var:t=vd4}varSetInt{value:i=1
 var:t=vd5}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd4}varSetInt{value:i=0
 var:t=vd5}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=3
 var:t=vap}}}tor{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -10602,14 +10674,14 @@ comparasion_func:t=more}varCompareInt{var_value:t=vhz
 value:i=0
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vap}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10625,7 +10697,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -10642,14 +10715,14 @@ value:i=7
 comparasion_func:t=equal}varCompareInt{var_value:t=vaw
 value:i=1
 comparasion_func:t=more}}actions{playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=22
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10661,7 +10734,8 @@ var:t=vd6}varSetInt{value:i=1
 var:t=vd8}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd6}varSetInt{value:i=0
 var:t=vd8}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -10757,14 +10831,14 @@ comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vap}varSetInt{value:i=8
 var:t=vhj}varSetInt{value:i=0
 var:t=vax}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=19
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10776,7 +10850,8 @@ var:t=vd9}varSetInt{value:i=1
 var:t=vd8}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd9}varSetInt{value:i=0
 var:t=vd8}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=0
 var:t=vao}}}tow{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -10907,11 +10982,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vh8
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vh2
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vh3
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vh4}varSetInt{value:i=5
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt8}varSetInt{value:i=5
 var:t=vhz}}}to4{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -10920,7 +10996,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vh2
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=1
-var:t=vh4}varSetInt{value:i=4
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt8}varSetInt{value:i=4
 var:t=vhz}}}to5{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -11054,11 +11131,12 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vh9
 value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vh3
-value:i=5
+value:i=6
 comparasion_func:t=more}varCompareInt{var_value:t=vh2
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vh4}varSetInt{value:i=5
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> You left the arena"
+var:t=txt8}varSetInt{value:i=5
 var:t=vhz}}}tpc{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -11067,7 +11145,8 @@ value:i=3
 comparasion_func:t=equal}varCompareInt{var_value:t=vh3
 value:i=1
 comparasion_func:t=less}}actions{varSetInt{value:i=2
-var:t=vh4}varSetInt{value:i=4
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt8}varSetInt{value:i=4
 var:t=vhz}}}tpd{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
@@ -11348,7 +11427,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vh2
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=2
-var:t=vh4}}}tps{is_enabled:b=1
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt8}}}tps{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.7}}conditions{varCompareInt{var_value:t=vhz
@@ -11360,7 +11440,8 @@ value:i=1
 comparasion_func:t=less}varCompareInt{var_value:t=vh3
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=1
-var:t=vh4}}}tpt{is_enabled:b=1
+var:t=vh4}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
+var:t=txt8}}}tpt{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=1}events{periodicEvent{time:r=0.5}}conditions{varCompareInt{var_value:t=vhz
@@ -11371,7 +11452,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vh3
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vhz}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -11386,7 +11467,7 @@ target:t=zas}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=15
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt8"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -11409,7 +11490,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vh2
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vhz}playHint{hintType:t=standard
-name:t="@txt_10"
+name:t="@txt_9"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -11424,7 +11505,7 @@ target:t=zas}unitSetProperties{object:t=pl
 object_type:t=isMarked
 object_marking:i=16
 speed:r=398.9}wait{time:r=1.7}playHint{hintType:t=standard
-name:t="@txt_8"
+name:t="@txt8"
 action:t=show
 shouldFadeOut:b=0
 time:r=7
@@ -11613,14 +11694,14 @@ value:i=0
 comparasion_func:t=equal}varCompareInt{var_value:t=vat
 value:i=2
 comparasion_func:t=less}}actions{playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
 target_marking:i=15
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_9"
+name:t="@txt_8"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -11700,7 +11781,8 @@ var:t=vec}varSetInt{value:i=0
 var:t=ved}varSetInt{value:i=0
 var:t=vas}varSetInt{value:i=0
 var:t=vaq}varSetInt{value:i=0
-var:t=vh0}varSetInt{value:i=1
+var:t=vh0}varSetInt{value:i=5
+var:t=vic}varSetInt{value:i=1
 var:t=vhz}varSetInt{value:i=0
 var:t=vao}}}tp7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -11918,7 +12000,8 @@ var:t=vei}varSetInt{value:i=1
 var:t=vej}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vei}varSetInt{value:i=0
 var:t=vej}varSetInt{value:i=0
-var:t=vh0}varSetInt{value:i=1
+var:t=vh0}varSetInt{value:i=5
+var:t=vic}varSetInt{value:i=1
 var:t=vhz}varSetInt{value:i=3
 var:t=vap}}}tqh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -11956,7 +12039,8 @@ var:t=vb9}varSetInt{value:i=40
 var:t=vam}varSetInt{value:i=9
 var:t=vad}varSetInt{value:i=0
 var:t=vab}varSetInt{value:i=0
-var:t=vh0}varSetInt{value:i=1
+var:t=vh0}varSetInt{value:i=5
+var:t=vic}varSetInt{value:i=1
 var:t=vhz}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -11992,7 +12076,8 @@ var:t=vek}varSetInt{value:i=1
 var:t=vem}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vek}varSetInt{value:i=0
 var:t=vem}varSetInt{value:i=0
-var:t=vh0}varSetInt{value:i=1
+var:t=vh0}varSetInt{value:i=5
+var:t=vic}varSetInt{value:i=1
 var:t=vhz}varSetInt{value:i=0
 var:t=vau}varSetInt{value:i=0
 var:t=vav}varSetInt{value:i=0
@@ -12105,7 +12190,8 @@ var:t=ven}varSetInt{value:i=1
 var:t=vem}wait{time:r=2.6}varSetInt{value:i=0
 var:t=ven}varSetInt{value:i=0
 var:t=vem}varSetInt{value:i=0
-var:t=vh0}varSetInt{value:i=1
+var:t=vh0}varSetInt{value:i=5
+var:t=vic}varSetInt{value:i=1
 var:t=vhz}varSetInt{value:i=0
 var:t=vao}}}tqm{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12283,7 +12369,8 @@ var:t=vao}varSetInt{value:i=8
 var:t=vev}varModify{operator:t=add
 value:r=-1
 var:t=vat}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=0
 var:t=vao}}}tqz{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12356,7 +12443,8 @@ var:t=vbo}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbo}varSetInt{value:i=1
 var:t=vbl}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbl}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=2
 var:t=vag}}}tq3{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12392,7 +12480,8 @@ var:t=vbs}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbs}varSetInt{value:i=1
 var:t=vet}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vet}varSetInt{value:i=0
-var:t=vew}varSetInt{value:i=1
+var:t=vew}varSetInt{value:i=5
+var:t=ve8}varSetInt{value:i=1
 var:t=vev}varSetInt{value:i=2
 var:t=vag}}}tq4{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12405,14 +12494,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vfg
 value:i=1
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12428,7 +12517,8 @@ var:t=vb1}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vb1}varSetInt{value:i=1
 var:t=vb8}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vb8}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=2
 var:t=vag}}}tq5{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12441,14 +12531,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vfg
 value:i=2
 comparasion_func:t=equal}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_11"
+name:t="@txt_10"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12464,7 +12554,8 @@ var:t=vb3}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vb3}varSetInt{value:i=1
 var:t=vbz}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vbz}varSetInt{value:i=0
-var:t=vfc}varSetInt{value:i=1
+var:t=vfc}varSetInt{value:i=5
+var:t=vfo}varSetInt{value:i=1
 var:t=vfb}varSetInt{value:i=2
 var:t=vag}}}tq6{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12479,14 +12570,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=2
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12502,7 +12593,8 @@ var:t=vcg}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcg}varSetInt{value:i=1
 var:t=vcn}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcn}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=2
 var:t=vag}}}tq7{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12517,14 +12609,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=2
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12540,7 +12632,8 @@ var:t=vci}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vci}varSetInt{value:i=1
 var:t=vce}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vce}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=2
 var:t=vag}}}tq8{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12555,14 +12648,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=3
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12578,7 +12671,8 @@ var:t=vcu}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcu}varSetInt{value:i=1
 var:t=vc1}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc1}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=2
 var:t=vag}}}tq9{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12593,14 +12687,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=3
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12616,7 +12710,8 @@ var:t=vcw}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcw}varSetInt{value:i=1
 var:t=vcs}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vcs}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=2
 var:t=vag}}}tra{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12631,14 +12726,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=4
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12654,7 +12749,8 @@ var:t=vc8}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc8}varSetInt{value:i=1
 var:t=vdf}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdf}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=2
 var:t=vag}}}trb{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12669,14 +12765,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=4
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12692,7 +12788,8 @@ var:t=vda}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vda}varSetInt{value:i=1
 var:t=vc6}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vc6}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=2
 var:t=vag}}}trc{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12707,14 +12804,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12730,7 +12827,8 @@ var:t=vdm}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdm}varSetInt{value:i=1
 var:t=vdt}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdt}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=2
 var:t=vag}}}trd{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12745,14 +12843,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=5
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12768,7 +12866,8 @@ var:t=vdo}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdo}varSetInt{value:i=1
 var:t=vdk}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdk}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=2
 var:t=vag}}}tre{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12783,14 +12882,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12806,7 +12905,8 @@ var:t=vd0}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd0}varSetInt{value:i=1
 var:t=vd7}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd7}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=2
 var:t=vag}}}trf{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12821,14 +12921,14 @@ comparasion_func:t=equal}varCompareInt{var_value:t=vad
 value:i=6
 comparasion_func:t=more}}actions{varSetInt{value:i=0
 var:t=vag}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=18
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12844,7 +12944,8 @@ var:t=vd2}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vd2}varSetInt{value:i=1
 var:t=vdy}wait{time:r=2.6}varSetInt{value:i=0
 var:t=vdy}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=2
 var:t=vag}}}trg{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12860,21 +12961,22 @@ var:t=vag}varSetInt{value:i=8
 var:t=vfr}varModify{operator:t=add
 value:r=-1
 var:t=vat}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=5
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_12"
+name:t="@txt_11"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=6
 target:t=pl
 target_type:t=isMarked}varSetInt{value:i=0
-var:t=vfs}varSetInt{value:i=1
+var:t=vfs}varSetInt{value:i=5
+var:t=vf4}varSetInt{value:i=1
 var:t=vfr}varSetInt{value:i=0
 var:t=vao}}}trh{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12890,21 +12992,22 @@ var:t=vag}varSetInt{value:i=8
 var:t=vf7}varModify{operator:t=add
 value:r=-1
 var:t=vat}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=7
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_13"
+name:t="@txt_12"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=8
 target:t=pl
 target_type:t=isMarked}varSetInt{value:i=0
-var:t=vf8}varSetInt{value:i=1
+var:t=vf8}varSetInt{value:i=5
+var:t=vgk}varSetInt{value:i=1
 var:t=vf7}varSetInt{value:i=0
 var:t=vao}}}tri{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12920,21 +13023,22 @@ var:t=vag}varSetInt{value:i=8
 var:t=vgn}varModify{operator:t=add
 value:r=-1
 var:t=vat}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=9
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_14"
+name:t="@txt_13"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=10
 target:t=pl
 target_type:t=isMarked}varSetInt{value:i=0
-var:t=vgo}varSetInt{value:i=1
+var:t=vgo}varSetInt{value:i=5
+var:t=vg0}varSetInt{value:i=1
 var:t=vgn}varSetInt{value:i=0
 var:t=vao}}}trj{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12950,21 +13054,22 @@ var:t=vag}varSetInt{value:i=8
 var:t=vg3}varModify{operator:t=add
 value:r=-1
 var:t=vat}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=11
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_15"
+name:t="@txt_14"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=12
 target:t=pl
 target_type:t=isMarked}varSetInt{value:i=0
-var:t=vg4}varSetInt{value:i=1
+var:t=vg4}varSetInt{value:i=5
+var:t=vhg}varSetInt{value:i=1
 var:t=vg3}varSetInt{value:i=0
 var:t=vao}}}trk{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -12980,21 +13085,22 @@ var:t=vag}varSetInt{value:i=8
 var:t=vhj}varModify{operator:t=add
 value:r=-1
 var:t=vat}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=13
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="@txt_16"
+name:t="@txt_15"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
 target_marking:i=14
 target:t=pl
 target_type:t=isMarked}varSetInt{value:i=0
-var:t=vhk}varSetInt{value:i=1
+var:t=vhk}varSetInt{value:i=5
+var:t=vhw}varSetInt{value:i=1
 var:t=vhj}varSetInt{value:i=0
 var:t=vao}}}trl{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -14599,13 +14705,43 @@ areaName:t=zc3
 colorCode:t=Neutral
 scale:r=9800
 scaleWithMap:b=1
-opacity:i=150}missionShowMapIcon{show:b=1
+opacity:i=150}missionShowMapLine{areaNameFrom:t=zc4
+areaNameTo:t=zc5
+show:b=1
+team:t=Both
+colorCode:t=Neutral
+scale:r=0.3
+curve:b=0
+arrow:b=1}missionShowMapLine{areaNameFrom:t=zc6
+areaNameTo:t=zc7
+show:b=1
+team:t=Both
+colorCode:t=Neutral
+scale:r=0.3
+curve:b=0}missionShowMapLine{areaNameFrom:t=zc8
+areaNameTo:t=zc9
+show:b=1
+team:t=Both
+colorCode:t=Neutral
+scale:r=0.3
+curve:b=0
+arrow:b=1}missionShowMapLine{areaNameFrom:t=zda
+areaNameTo:t=zdb
+show:b=1
+team:t=Both
+colorCode:t=Neutral
+scale:r=0.3
+curve:b=0
+arrow:b=1}missionShowMapIcon{show:b=1
+iconName:t="ui/gameuiskin#waypoint_big.svg"
+areaName:t=zdc
+colorCode:t=Neutral}missionShowMapIcon{show:b=1
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t=zc4
+areaName:t=zdd
 colorCode:t=Neutral
 scale:r=0.01}missionShowMapIcon{show:b=1
 iconName:t="ui/gameuiskin#objective_fighter.svg"
-areaName:t=zc5
+areaName:t=zde
 colorCode:t=Neutral
 scale:r=0.01}}}tuz{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
@@ -14633,23 +14769,22 @@ area:t=zac}}}tu0{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
 enableAfterComplete:b=0}events{initMission{}}conditions{}actions{varSetString{value:t="<color=#FFD24A>Waiting for an opponent</color>"
-var:t=txt_0}varSetString{value:t="<color=#FFD24A>CRASH WHILE WAITING</color> - you keep your place"
+var:t=txt_0}varSetString{value:t="<color=#FFD24A>CRASH WHILE WAITING</color> - one more crash = PAUSE"
 var:t=txt_1}varSetString{value:t="<color=#FF7A66>ARENA BORDER</color> - turn back! Who leaves first, loses"
-var:t=txt_2}varSetString{value:t="Opponent went down. The fight will restart."
-var:t=txt_3}varSetString{value:t="Your opponent has left. Back to the waiting area."
+var:t=txt_2}varSetString{value:t="<color=#FFD24A>OPPONENT CRASHED</color> - starting again"
+var:t=txt_3}varSetString{value:t="<color=#FFD24A>OPPONENT HAS LEFT</color> - back to the waiting area"
 var:t=txt_4}varSetString{value:t="<color=#FFD24A>CRASH BEFORE THE FIGHT</color> - starting again"
 var:t=txt_5}varSetString{value:t="<color=#FF7A66>FIGHT!</color>"
-var:t=txt_6}varSetString{value:t="<color=#8CFF8C>DOUBLE KILL</color> - the same fight starts again"
-var:t=txt_7}varSetString{value:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
-var:t=txt_8}varSetString{value:t="<color=#FFD24A>Waiting for an opponent</color> - another fight must end first"
-var:t=txt_9}varSetString{value:t="<color=#8CFF8C>YOU WIN!</color> You are next to go up"
-var:t=txt_10}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 2"
-var:t=txt_11}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 3"
-var:t=txt_12}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 4"
-var:t=txt_13}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 5"
-var:t=txt_14}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 6"
-var:t=txt_15}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 7"
-var:t=txt_16}}}}mission_objectives{isCategory:b=1
+var:t=txt_6}varSetString{value:t="<color=#8CFF8C>DOUBLE KILL</color> - starting again"
+var:t=txt_7}varSetString{value:t="<color=#FFD24A>Waiting for an opponent</color> - another fight must end first"
+var:t=txt_8}varSetString{value:t="<color=#8CFF8C>YOU WIN!</color> Wait for your next arena"
+var:t=txt_9}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 2"
+var:t=txt_10}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 3"
+var:t=txt_11}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 4"
+var:t=txt_12}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 5"
+var:t=txt_13}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 6"
+var:t=txt_14}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 7"
+var:t=txt_15}}}}mission_objectives{isCategory:b=1
 is_enabled:b=1
 "Win: you go up. Lose: you go down. Arena 1 is the top."{is_enabled:b=1
 comments:t=""
@@ -14669,13 +14804,13 @@ type:t=abstractMissionObjective
 props{isPrimary:b=0
 timeLimit:i=91600
 blink:b=0
-alwaysShow:b=0}onSuccess{}onFailed{}}"Who leaves the arena first, loses at once."{is_enabled:b=1
+alwaysShow:b=0}onSuccess{}onFailed{}}"Who leaves the arena first, loses."{is_enabled:b=1
 comments:t=""
 type:t=abstractMissionObjective
 props{isPrimary:b=0
 timeLimit:i=91600
 blink:b=0
-alwaysShow:b=0}onSuccess{}onFailed{}}"Double kill: the same fight starts again."{is_enabled:b=1
+alwaysShow:b=0}onSuccess{}onFailed{}}"Double kill: the fight starts again."{is_enabled:b=1
 comments:t=""
 type:t=abstractMissionObjective
 props{isPrimary:b=0
@@ -14997,22 +15132,21 @@ txt6:t=""
 txt7:t=""
 txt8:t=""
 txt_0:t="<color=#FFD24A>Waiting for an opponent</color>"
-txt_1:t="<color=#FFD24A>CRASH WHILE WAITING</color> - you keep your place"
+txt_1:t="<color=#FFD24A>CRASH WHILE WAITING</color> - one more crash = PAUSE"
 txt_2:t="<color=#FF7A66>ARENA BORDER</color> - turn back! Who leaves first, loses"
-txt_3:t="Opponent went down. The fight will restart."
-txt_4:t="Your opponent has left. Back to the waiting area."
+txt_3:t="<color=#FFD24A>OPPONENT CRASHED</color> - starting again"
+txt_4:t="<color=#FFD24A>OPPONENT HAS LEFT</color> - back to the waiting area"
 txt_5:t="<color=#FFD24A>CRASH BEFORE THE FIGHT</color> - starting again"
 txt_6:t="<color=#FF7A66>FIGHT!</color>"
-txt_7:t="<color=#8CFF8C>DOUBLE KILL</color> - the same fight starts again"
-txt_8:t="<color=#FF7A66>YOU LOSE.</color> Wait for your next arena"
-txt_9:t="<color=#FFD24A>Waiting for an opponent</color> - another fight must end first"
-txt_10:t="<color=#8CFF8C>YOU WIN!</color> You are next to go up"
-txt_11:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 2"
-txt_12:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 3"
-txt_13:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 4"
-txt_14:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 5"
-txt_15:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 6"
-txt_16:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 7"}dialogs{}airfields{}effects{}units{armada{name:t=t1_player01
+txt_7:t="<color=#8CFF8C>DOUBLE KILL</color> - starting again"
+txt_8:t="<color=#FFD24A>Waiting for an opponent</color> - another fight must end first"
+txt_9:t="<color=#8CFF8C>YOU WIN!</color> Wait for your next arena"
+txt_10:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 2"
+txt_11:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 3"
+txt_12:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 4"
+txt_13:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 5"
+txt_14:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 6"
+txt_15:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 7"}dialogs{}airfields{}effects{}units{armada{name:t=t1_player01
 tm:m=[[1,0,0][0,1,0][0,0,1][31000,5000,-31000]]
 unit_class:t=dummy_plane
 weapons:t=""
@@ -15482,35 +15616,35 @@ tm:m=[[0.707,0,0.707][0,1,0][-0.707,0,0.707][7826,183,3174]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o16
-tm:m=[[0,0,1][0,1,0][-1,0,0][7578,162,500]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,161,500]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o17
-tm:m=[[0,0,1][0,1,0][-1,0,0][7622,155,800]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,158,800]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o18
-tm:m=[[0,0,1][0,1,0][-1,0,0][7578,164,1100]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,162,1100]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o19
-tm:m=[[0,0,1][0,1,0][-1,0,0][7622,160,1400]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,162,1400]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o20
-tm:m=[[0,0,1][0,1,0][-1,0,0][7578,165,1700]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,164,1700]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o21
-tm:m=[[0,0,1][0,1,0][-1,0,0][7622,162,2000]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,164,2000]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o22
-tm:m=[[0,0,1][0,1,0][-1,0,0][7578,152,2300]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,151,2300]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o23
-tm:m=[[0,0,1][0,1,0][-1,0,0][7622,172,2600]]
+tm:m=[[0,0,1][0,1,0][-1,0,0][7600,172,2600]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o24
@@ -15530,43 +15664,115 @@ tm:m=[[0,0,1][0,1,0][-1,0,0][7620,177,150]]
 unit_class:t=airshow_buoy
 props{army:i=0
 count:i=0}way{}}structures{name:t=o28
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][10122.4,148.9,2589.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o29
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][10407.3,161.6,2666.1]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o30
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][10417,161.8,2668.7]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o31
+tm:m=[[0.259,0,-0.966][0,1,0][0.966,0,0.259][10731.3,177.3,2442.4]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o32
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][11045.6,191.4,2216]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o33
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][11055.2,191.6,2218.6]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o34
+tm:m=[[0.259,0,-0.966][0,1,0][0.966,0,0.259][11214.2,187.3,2571.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o35
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][11373.2,181.4,2924.9]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o36
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][11382.9,181.4,2927.5]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o37
+tm:m=[[0.259,0,-0.966][0,1,0][0.966,0,0.259][11697.2,181.9,2701.2]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o38
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][12011.5,184.5,2474.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o39
+tm:m=[[-0.966,0,-0.259][0,1,0][0.259,0,-0.966][12021.1,184.2,2477.4]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o40
+tm:m=[[0.498,0.087,-0.863][-0.044,0.996,0.075][0.866,0,0.5][10004.5,170.1,1092.2]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o41
+tm:m=[[0.498,-0.087,-0.863][0.044,0.996,-0.075][0.866,0,0.5][9995.5,169.6,1107.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o42
+tm:m=[[0.498,0.087,-0.863][-0.044,0.996,0.075][0.866,0,0.5][10524.1,187.1,1392.2]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o43
+tm:m=[[0.498,-0.087,-0.863][0.044,0.996,-0.075][0.866,0,0.5][10515.1,186.6,1407.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o44
+tm:m=[[0.498,0.087,-0.863][-0.044,0.996,0.075][0.866,0,0.5][11043.7,203,1692.2]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o45
+tm:m=[[0.498,-0.087,-0.863][0.044,0.996,-0.075][0.866,0,0.5][11034.7,202.7,1707.8]]
+unit_class:t=airshow_buoy
+props{army:i=0
+count:i=0}way{}}structures{name:t=o46
 tm:m=[[1,0,0][0,1,0][0,0,1][7600,600,3330]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o29
+count:i=0}way{}}structures{name:t=o47
 tm:m=[[1,0,0][0,1,0][0,0,1][7600,600,3470]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o30
-tm:m=[[1,0,0][0,1,0][0,0,1][7600,1250,3330]]
+count:i=0}way{}}structures{name:t=o48
+tm:m=[[1,0,0][0,1,0][0,0,1][7600,1100,3330]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o31
-tm:m=[[1,0,0][0,1,0][0,0,1][7600,1250,3470]]
+count:i=0}way{}}structures{name:t=o49
+tm:m=[[1,0,0][0,1,0][0,0,1][7600,1100,3470]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o32
-tm:m=[[1,0,0][0,1,0][0,0,1][4900,650,-260]]
+count:i=0}way{}}structures{name:t=o50
+tm:m=[[1,0,0][0,1,0][0,0,1][8700,900,540]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o33
-tm:m=[[1,0,0][0,1,0][0,0,1][4900,650,-140]]
+count:i=0}way{}}structures{name:t=o51
+tm:m=[[1,0,0][0,1,0][0,0,1][8700,900,660]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o34
-tm:m=[[1,0,0][0,1,0][0,0,1][5700,450,-260]]
+count:i=0}way{}}structures{name:t=o52
+tm:m=[[1,0,0][0,1,0][0,0,1][9500,700,540]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o35
-tm:m=[[1,0,0][0,1,0][0,0,1][5700,450,-140]]
+count:i=0}way{}}structures{name:t=o53
+tm:m=[[1,0,0][0,1,0][0,0,1][9500,700,660]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o36
-tm:m=[[1,0,0][0,1,0][0,0,1][6500,650,-260]]
+count:i=0}way{}}structures{name:t=o54
+tm:m=[[1,0,0][0,1,0][0,0,1][10300,900,540]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
-count:i=0}way{}}structures{name:t=o37
-tm:m=[[1,0,0][0,1,0][0,0,1][6500,650,-140]]
+count:i=0}way{}}structures{name:t=o55
+tm:m=[[1,0,0][0,1,0][0,0,1][10300,900,660]]
 unit_class:t=barrage_balloon_unit
 props{army:i=0
 count:i=0}way{}}}areas{zaa{type:t=Cylinder
@@ -15774,11 +15980,29 @@ tm:m=[[1,0,0][0,1,0][0,0,1][-16500,1500,-26000]]
 props{}}zc3{type:t=Point
 tm:m=[[1,0,0][0,1,0][0,0,1][8000,1500,2000]]
 props{}}zc4{type:t=Point
-tm:m=[[1,0,0][0,1,0][0,0,1][-32500,1500,-32500]]
+tm:m=[[1,0,0][0,1,0][0,0,1][8300,1500,600]]
 props{}}zc5{type:t=Point
-tm:m=[[1,0,0][0,1,0][0,0,1][32500,1500,32500]]
-props{}}zc6{type:t=Box
-tm:m=[[70000,0,0][0,10000,0][0,0,70000][0,0,0]]
+tm:m=[[1,0,0][0,1,0][0,0,1][10900,1500,600]]
+props{}}zc6{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][7600,1500,-300]]
 props{}}zc7{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][7600,1500,2800]]
+props{}}zc8{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][10000,1500,1100]]
+props{}}zc9{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][11300,1500,1850]]
+props{}}zda{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][10200,1500,2300]]
+props{}}zdb{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][12130,1500,2820]]
+props{}}zdc{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][7600,1500,3400]]
+props{}}zdd{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][-32500,1500,-32500]]
+props{}}zde{type:t=Point
+tm:m=[[1,0,0][0,1,0][0,0,1][32500,1500,32500]]
+props{}}zdf{type:t=Box
+tm:m=[[70000,0,0][0,10000,0][0,0,70000][0,0,0]]
+props{}}zdg{type:t=Point
 tm:m=[[200,0,0][0,200,0][0,0,200][13000,2000,2000]]
 props{}}}objLayers{layer{enabled:b=1}layer{enabled:b=1}layer{enabled:b=1}layer{enabled:b=1}layer{enabled:b=1}layer{enabled:b=1}}wayPoints{}
