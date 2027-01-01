@@ -15233,7 +15233,7 @@ object_type:t=isMarked
 object_marking:i=17}varSetInt{value:i=-1
 var:t=vi6
 input_var:t="@txtnick"}playHint{hintType:t=bottom
-name:t="1 <x"
+name:t="1 <Color=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15242,7 +15242,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="2 <Link=a"
+name:t="2 <COLOR=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15251,7 +15251,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="3 <color=#FFFFD24A"
+name:t="3 <color =#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15260,7 +15260,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="4 <b"
+name:t="4 < color=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15269,7 +15269,16 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="5 <color=#FFFFD24A "
+name:t="5 <color:#FFFFD24A"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=17
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="6 <color=#00000000>"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15292,7 +15301,7 @@ object_type:t=isMarked
 object_marking:i=18}varSetInt{value:i=-1
 var:t=vi6
 input_var:t="@txtnick"}playHint{hintType:t=bottom
-name:t="1 <x"
+name:t="1 <Color=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15301,7 +15310,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="2 <Link=a"
+name:t="2 <COLOR=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15310,7 +15319,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="3 <color=#FFFFD24A"
+name:t="3 <color =#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15319,7 +15328,7 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="4 <b"
+name:t="4 < color=#FFFFD24A"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
@@ -15328,7 +15337,16 @@ target:t=pl
 target_type:t=isMarked
 var_name:t=vi6
 var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
-name:t="5 <color=#FFFFD24A "
+name:t="5 <color:#FFFFD24A"
+action:t=show
+shouldFadeOut:b=0
+time:r=6
+target_marking:i=18
+target:t=pl
+target_type:t=isMarked
+var_name:t=vi6
+var_style:t=playerId}wait{time:r=7}playHint{hintType:t=bottom
+name:t="6 <color=#00000000>"
 action:t=show
 shouldFadeOut:b=0
 time:r=6
