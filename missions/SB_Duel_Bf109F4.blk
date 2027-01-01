@@ -1,6 +1,6 @@
 mission_settings{
 player{
-army:i=1
+army:i=0
 wing:t="t1_player01"
 wing:t="t1_player02"
 wing:t="t1_player03"
@@ -11,7 +11,7 @@ wing:t="t1_player07"
 wing:t="t1_player08"
 }
 player_teamB{
-army:i=2
+army:i=0
 wing:t="t2_player01"
 wing:t="t2_player02"
 wing:t="t2_player03"
@@ -23,13 +23,13 @@ wing:t="t2_player08"
 }
 mission{
 level:t="levels/kursk.bin"
-type:t="domination"
+type:t="training"
 restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | Bf 109 F-4 | v46 | Win and climb! | All pilots welcome"
-locDesc:t="Welcome! Join any time and press To Battle. Everyone fights alone. You get your own 1v1 fight in the Bf 109 F-4, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
+locName:t="SB DUELS 1v1 | Bf 109 F-4 | v47 | Win and climb! | All pilots welcome"
+locDesc:t="Welcome! Join any time and press To Battle. You get your own 1v1 fight in the Bf 109 F-4, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. While you wait, fly the aerobatic course. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
@@ -137,7 +137,6 @@ bf-109f-4_hungary:b=yes
 }
 }
 }
-gt_ffa:b=yes
 editSlotbar{
 keepOwnUnits:b=no
 country_germany{
@@ -306,27 +305,45 @@ resetStrictSpawnIndex:b=0
 isAirfield:b=0
 isUnit:b=0
 useExisting:b=0
-isIndividual:b=1
-onlyOnePlayerPerSpawnPoint:b=0
+isIndividual:b=0
+onlyOnePlayerPerSpawnPoint:b=1
 removeAreas:b=0
 replaceAreas:b=0
-canSpawnOnNeutral:b=1
+canSpawnOnNeutral:b=0
 showOnMap:b=1
 radius:r=-1
 forceCreate:b=0
 ignoreTeamsOnReuse:b=0
 offset:p3=0,0,0
 target:t=zat
-target:t=zau
 target:t=zav
-target:t=zaw
 target:t=zax
-target:t=zay
 target:t=zaz
-target:t=za0
 target:t=za1
+team:t=A
+tags{tank:b=0}}missionMarkAsRespawnPoint{loc_name:t="Waiting area"
+spawnEffect:b=0
+isStrictSpawn:b=1
+resetStrictSpawnIndex:b=0
+isAirfield:b=0
+isUnit:b=0
+useExisting:b=0
+isIndividual:b=0
+onlyOnePlayerPerSpawnPoint:b=1
+removeAreas:b=0
+replaceAreas:b=0
+canSpawnOnNeutral:b=0
+showOnMap:b=1
+radius:r=-1
+forceCreate:b=0
+ignoreTeamsOnReuse:b=0
+offset:p3=0,0,0
+target:t=zau
+target:t=zaw
+target:t=zay
+target:t=za0
 target:t=za2
-team:t=Both
+team:t=B
 tags{tank:b=0}}}}tab{is_enabled:b=1
 props{actionsType:t=PERFORM_ONE_BY_ONE
 conditionsType:t=ALL
