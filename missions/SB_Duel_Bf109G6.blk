@@ -1,6 +1,6 @@
 mission_settings{
 player{
-army:i=0
+army:i=1
 wing:t="t1_player01"
 wing:t="t1_player02"
 wing:t="t1_player03"
@@ -11,7 +11,7 @@ wing:t="t1_player07"
 wing:t="t1_player08"
 }
 player_teamB{
-army:i=0
+army:i=2
 wing:t="t2_player01"
 wing:t="t2_player02"
 wing:t="t2_player03"
@@ -23,13 +23,13 @@ wing:t="t2_player08"
 }
 mission{
 level:t="levels/kursk.bin"
-type:t="training"
+type:t="domination"
 restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
 locName:t="SB DUELS 1v1 | Bf 109 G-6 | Win and climb! | All pilots welcome"
-locDesc:t="Welcome! Join any time, pick a team and press To Battle. You get your own 1v1 fight in the Bf 109 G-6, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. From 2 to 16 pilots."
+locDesc:t="Welcome! Join any time and press To Battle. Everyone fights for himself. You get your own 1v1 fight in the Bf 109 G-6, starting nose to nose from 7 km. Weapons unlock after 35 seconds. Who leaves the arena first, loses. Win and climb to the next arena. Lose and fight again one arena lower. From 2 to 16 pilots."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
@@ -133,6 +133,7 @@ bf-109g-6_finland:b=yes
 }
 }
 }
+gt_ffa:b=yes
 editSlotbar{
 keepOwnUnits:b=no
 country_germany{
@@ -300,50 +301,27 @@ resetStrictSpawnIndex:b=no
 isAirfield:b=no
 isUnit:b=no
 useExisting:b=no
-isIndividual:b=no
-onlyOnePlayerPerSpawnPoint:b=yes
+isIndividual:b=yes
+onlyOnePlayerPerSpawnPoint:b=no
 removeAreas:b=no
 replaceAreas:b=no
-canSpawnOnNeutral:b=no
+canSpawnOnNeutral:b=yes
 showOnMap:b=yes
 radius:r=-1
 forceCreate:b=no
 ignoreTeamsOnReuse:b=no
 offset:p3=0, 0, 0
 target:t=zat
-target:t=zav
-target:t=zax
-target:t=zaz
-target:t=za1
-team:t=A
-tags{
-tank:b=no
-}
-}
-missionMarkAsRespawnPoint{
-loc_name:t="Waiting area"
-spawnEffect:b=no
-isStrictSpawn:b=yes
-resetStrictSpawnIndex:b=no
-isAirfield:b=no
-isUnit:b=no
-useExisting:b=no
-isIndividual:b=no
-onlyOnePlayerPerSpawnPoint:b=yes
-removeAreas:b=no
-replaceAreas:b=no
-canSpawnOnNeutral:b=no
-showOnMap:b=yes
-radius:r=-1
-forceCreate:b=no
-ignoreTeamsOnReuse:b=no
-offset:p3=0, 0, 0
 target:t=zau
+target:t=zav
 target:t=zaw
+target:t=zax
 target:t=zay
+target:t=zaz
 target:t=za0
+target:t=za1
 target:t=za2
-team:t=B
+team:t=Both
 tags{
 tank:b=no
 }
