@@ -150,7 +150,7 @@ allModifications:b=yes
 }
 }
 }
-name:t="SB_Duel_Ladder"
+name:t="SB_Duels_1v1_Join_Now"
 }
 spectator_points{}
 briefing{

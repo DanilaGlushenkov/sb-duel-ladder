@@ -85,7 +85,7 @@ def main():
     os.makedirs(OUT,exist_ok=True)
     for p,q in planes.items(): save(os.path.join(OUT,title(q["name"])+".blk"),mission(p,q,title(q["name"])))
     p=state["plane"]; 
-    for t in (LIVE,OLD): save(os.path.join(OUT,t+".blk"),mission(p,planes[p],t))      # OLD = first link, still in use by some players
+    for t in (LIVE,OLD): save(os.path.join(OUT,t+".blk"),mission(p,planes[p],LIVE))      # OLD = first link, still in use; same name inside, because the game filters the planes only if the title in the list = the name inside
     save(os.path.join(T,"planes.json"),json.dumps(planes,indent=1,ensure_ascii=False)+"\n"); save(os.path.join(T,"state.json"),json.dumps(state,indent=1)+"\n")
     # no https:// on purpose: the game sends POST, GitHub refuses it (403); via http it is redirected and becomes a normal GET
     raw=f"raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY','DanilaGlushenkov/sb-duel-ladder')}/main/missions/"
