@@ -28,8 +28,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="1v1 DUELS | @NAME@ | Win and meet the best | Join any time | v54"
-locDesc:t="Fair 1v1 duels: only you and one opponent, both in the @NAME@, with the same start. Nobody else can attack you. HOW IT WORKS: Press To Battle and fly in the waiting zone. When an opponent is ready, the map moves you both to your own arena, nose to nose, 7 km apart. One fight, no time limit. WIN: you move closer to Arena 1, where the best pilots fight. LOSE: with 4 or more pilots you usually get an easier opponent. Nobody is out: your next duel starts by itself. RULES: Weapons unlock after 35 seconds. If you leave the arena, you lose. While you wait, fly the aerobatic course. New to duels? You are welcome, join and leave any time. YOU NEED: the @NAME@ in your hangar, or this mission in your own mission list."
+locName:t="SB 1v1 DUELS | @NAME@ | Win and meet the best | Join any time | v55"
+locDesc:t="Fair 1v1 duels in Simulator Battles (SB), cockpit view: only you and one opponent, both in the @NAME@, with the same start. Nobody else can attack you. HOW IT WORKS: Press To Battle and fly in the waiting zone. When an opponent is ready, the map moves you both to your own arena, nose to nose, 7 km apart. One fight, no time limit. WIN: you move closer to Arena 1, where the best pilots fight. LOSE: with 4 or more pilots you usually get an easier opponent. Nobody is out: your next duel starts by itself. RULES: Weapons unlock after 35 seconds. If you leave the arena, you lose. While you wait, fly the aerobatic course. New to duels? You are welcome, join and leave any time. YOU NEED: the @NAME@ in your hangar, or this mission in your own mission list."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2

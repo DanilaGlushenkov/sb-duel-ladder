@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v54).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v55).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. It is only you and one opponent in your own arena. Win and you move closer to Arena 1, where the best pilots fight. Lose and you usually get an easier opponent. Nobody is out, and you can join or leave at any time. Everybody flies the same plane, and you can take it from any nation that has it.
 
