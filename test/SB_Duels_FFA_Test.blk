@@ -28,8 +28,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB DUELS 1v1 | La-5FN | v55 | Everyone against everyone | TEST"
-locDesc:t="Fair 1v1 duels in Simulator Battles (SB), cockpit view: only you and one opponent, both in the La-5FN, with the same start. Nobody else can attack you. HOW IT WORKS: Press To Battle and fly in the waiting zone. When an opponent is ready, the map moves you both to your own arena, nose to nose, 7 km apart. One fight, no time limit. WIN: you move closer to Arena 1, where the best pilots fight. LOSE: with 4 or more pilots you usually get an easier opponent. Nobody is out: your next duel starts by itself. RULES: Weapons unlock after 35 seconds. If you leave the arena, you lose. While you wait, fly the aerobatic course. New to duels? You are welcome, join and leave any time. YOU NEED: the La-5FN in your hangar, or this mission in your own mission list."
+locName:t="SB DUELS 1v1 | La-5FN | v56 | Everyone against everyone | TEST"
+locDesc:t="1v1 duels in Simulator Battles (SB). Both pilots fly the La-5FN and start head-on, 7 km apart. Opponents are matched automatically. Press To Battle and wait in the air: the map moves you and your opponent to your own arena. The winner moves towards Arena 1, where the strongest pilots fight. The loser moves one arena away from it. Then the next duel starts. Weapons unlock after 35 seconds. If you leave the arena, you lose. 2 to 16 pilots, join any time. You need the La-5FN in your hangar, or this mission in your mission list."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2
@@ -2421,7 +2421,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=ve2
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vey}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>YOU WIN!</color> You hold ARENA 1. Next challenger soon"
+name:t="<color=#8CFF8C>YOU WIN!</color> You hold ARENA 1. Next opponent soon"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2459,7 +2459,7 @@ comparasion_func:t=equal}varCompareInt{var_value:t=ve1
 value:i=0
 comparasion_func:t=more}}actions{varSetInt{value:i=8
 var:t=vey}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>YOU WIN!</color> You hold ARENA 1. Next challenger soon"
+name:t="<color=#8CFF8C>YOU WIN!</color> You hold ARENA 1. Next opponent soon"
 action:t=show
 shouldFadeOut:b=0
 time:r=10
@@ -2868,7 +2868,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 1 (TOP)"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 1 (TOP)"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -4095,7 +4095,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 2"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 2"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -5457,7 +5457,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 3"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 3"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -6823,7 +6823,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 4"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 4"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -8193,7 +8193,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 5"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 5"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -9567,7 +9567,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 6"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 6"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -10945,7 +10945,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 7"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 7"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -12332,7 +12332,7 @@ time:r=8
 target_marking:i=21
 target:t=pl
 target_type:t=isMarked}playHint{hintType:t=standard
-name:t="<color=#8CFF8C>Opponent found</color> - you move up, closer to the best: ARENA 8"
+name:t="<color=#8CFF8C>Opponent found</color> - you move to a stronger arena: ARENA 8"
 action:t=show
 shouldFadeOut:b=0
 time:r=8
@@ -15197,13 +15197,13 @@ var:t=txt_13}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next 
 var:t=txt_14}varSetString{value:t="<color=#8CFF8C>Opponent found</color> - next fight: ARENA 7"
 var:t=txt_15}}}}mission_objectives{isCategory:b=1
 is_enabled:b=1
-"Win: you move closer to Arena 1, where the best pilots fight."{is_enabled:b=1
+"Win: you move towards Arena 1, where the strongest pilots fight."{is_enabled:b=1
 comments:t=""
 type:t=abstractMissionObjective
 props{isPrimary:b=0
 timeLimit:i=91600
 blink:b=0
-alwaysShow:b=0}onSuccess{}onFailed{}}"Lose: you usually get an easier opponent. Nobody is out."{is_enabled:b=1
+alwaysShow:b=0}onSuccess{}onFailed{}}"Lose: you move one arena away from Arena 1."{is_enabled:b=1
 comments:t=""
 type:t=abstractMissionObjective
 props{isPrimary:b=0
