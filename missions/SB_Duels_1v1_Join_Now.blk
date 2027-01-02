@@ -28,8 +28,8 @@ restoreType:t="attempts"
 optionalTakeOff:b=no
 environment:t="Day"
 weather:t="clear"
-locName:t="SB 1v1 Duels | La-5FN | Automatic matchmaking | Everyone welcome | v56"
-locDesc:t="1v1 duels in Simulator Battles (SB). Both pilots fly the La-5FN and start head-on, 7 km apart. Opponents are matched automatically. Press To Battle and wait in the air: the map moves you and your opponent to your own arena. The winner moves towards Arena 1, where the strongest pilots fight. The loser moves one arena away from it. Then the next duel starts. Weapons unlock after 35 seconds. If you leave the arena, you lose. 2 to 16 pilots, join any time. You need the La-5FN in your hangar, or this mission in your mission list."
+locName:t="SB 1v1 Duels | La-5FN | Automatic matchmaking | Everyone welcome | v57"
+locDesc:t="1v1 duels in Simulator Battles (SB). Both pilots fly the La-5FN and start head-on, 7 km apart. Opponents are matched automatically. Press To Battle and wait in the air: the map moves you and your opponent to your own arena. The winner moves towards Arena 1, where the strongest pilots fight. The loser moves one arena away from it. Then the next duel starts. Weapons unlock after 35 seconds. If you leave the arena, you lose. 2 to 16 pilots, join any time. You need your own La-5FN in a crew slot, other planes cannot take off."
 difficulty:t="hardcore"
 netDifficultyBlk{
 baseDifficulty:i=2

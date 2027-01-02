@@ -2,7 +2,7 @@
 
 [Инструкция на русском](README.ru.md)
 
-> **Beta (v56).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
+> **Beta (v57).** Tested with bots, tests with real pilots are in progress. Found a bug? Write to OK-DAN in the game.
 
 1v1 duels in Simulator mode for 2–16 pilots on Kursk. It is only you and one opponent in your own arena. Win and you move closer to Arena 1, where the best pilots fight. Lose and you usually get an easier opponent. Nobody is out, and you can join or leave at any time. Everybody flies the same plane, and you can take it from any nation that has it.
 
@@ -27,10 +27,10 @@ raw.githubusercontent.com/DanilaGlushenkov/sb-duel-ladder/main/missions/SB_Duels
 
 ## How to play
 1. Custom Battles → Create session → Missions by URL → **Add mission**.
-2. Paste the title and the URL from above. The title must match, otherwise the plane is not set. Paste the URL **without** `https://`, exactly as shown. With it the game says "Mission download failed".
+2. Paste the title and the URL from above. Paste the URL **without** `https://`, exactly as shown. With it the game says "Mission download failed".
 3. Click the mission once so that it loads. **Press the round refresh button before you create a room**: the game keeps your old copy, and an old copy can block nations.
-4. One pilot creates the room in Simulator Battles, the others join. Please spread over both teams. Your opponent can come from either team.
-5. **Every pilot needs the map in his own list, with the same title as the host.** Then the game gives him the plane of any listed nation. Without the map he only gets planes from his own hangar, and for example the German La-5FN is not available.
+4. One pilot creates the room in Simulator Battles, the others join. Set the battle rating limit (min and max) to the rating of the plane, for example 4.0 for the La-5FN. Please spread over both teams. Your opponent can come from either team.
+5. **Every pilot needs the plane in his own hangar, in a crew slot.** The lobby shows your normal slots, but only the plane of the map can take off.
 
 ## Train another plane
 Same steps, with the title and URL of the plane:
