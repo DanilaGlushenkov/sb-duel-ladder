@@ -29,7 +29,7 @@ The main link always has the plane of the next official **SB Air 1x1** tournamen
 2. Paste the title and the URL from above. **The title must be exactly the same**, otherwise the lobby shows all your planes instead of only the plane of the map. Paste the URL **without** `https://`, exactly as shown. With it the game says "Mission download failed".
 3. Click the mission once so that it loads. **Press the round refresh button before you create a room**: the game keeps your old copy, and an old copy can block nations.
 4. One pilot creates the room in Simulator Battles, the others join. Set the battle rating limit (min and max) to the rating of the plane, for example 4.0 for the La-5FN. Please spread over both teams. Your opponent can come from either team.
-5. **Every pilot needs the plane in his own hangar, in a crew slot.** Other planes cannot take off. If the lobby shows all your planes, the title in your mission list is wrong (see step 2).
+5. **Every pilot needs the plane in his own hangar, in a crew slot.** Other planes cannot take off. **The lobby also shows planes that you do not own** (for example the German La-5FN), and you cannot take off with them. Choose the nation where you own the plane. If the lobby shows all your planes, the title in your mission list is wrong (see step 2).
 
 ## Train another plane
 Same steps, with the title and URL of the plane:
